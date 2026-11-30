@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-23T10:20:54Z",
+ "collected_at": "2026-11-30T11:11:33Z",
  "items": [
   {
    "provider": "golds",
@@ -7,6 +7,13 @@
    "lat": 8.3798,
    "lng": 77.04688,
    "store": "Gold's Gym"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 8.54028,
+   "lng": 76.92441,
+   "store": "Apollo Pharmacy"
   },
   {
    "provider": "golds",
@@ -221,9 +228,9 @@
   {
    "provider": "apollo",
    "signal": "store",
-   "lat": 8.54032,
-   "lng": 76.92433,
-   "store": "Apollo Pharmacy Pongumoodu"
+   "lat": 8.54031,
+   "lng": 76.92439,
+   "store": "Apollo Pharmacy"
   },
   {
    "provider": "golds",
@@ -237,34 +244,6 @@
    "signal": "store",
    "lat": 9.67018,
    "lng": 76.33942,
-   "store": "Apollo Pharmacy"
-  },
-  {
-   "provider": "golds",
-   "signal": "store",
-   "lat": 12.26802,
-   "lng": 75.11322,
-   "store": "Gold's Gym"
-  },
-  {
-   "provider": "apollo",
-   "signal": "store",
-   "lat": 13.34019,
-   "lng": 74.7496,
-   "store": "Apollo Pharmacy"
-  },
-  {
-   "provider": "apollo",
-   "signal": "store",
-   "lat": 13.84303,
-   "lng": 75.7002,
-   "store": "Apollo Pharmacy"
-  },
-  {
-   "provider": "apollo",
-   "signal": "store",
-   "lat": 13.85075,
-   "lng": 75.70503,
    "store": "Apollo Pharmacy"
   },
   {
@@ -795,6 +774,13 @@
   {
    "provider": "apollo",
    "signal": "store",
+   "lat": 12.80693,
+   "lng": 77.69824,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
    "lat": 12.724,
    "lng": 77.83315,
    "store": "Apollo Pharmacy"
@@ -1241,6 +1227,13 @@
    "store": "cult.fit"
   },
   {
+   "provider": "instamart",
+   "signal": "store",
+   "lat": 12.97356,
+   "lng": 77.60932,
+   "store": "Instamart"
+  },
+  {
    "provider": "zepto",
    "signal": "store",
    "lat": 12.97228,
@@ -1383,8 +1376,8 @@
   {
    "provider": "apollo",
    "signal": "store",
-   "lat": 12.97297,
-   "lng": 77.69944,
+   "lat": 12.97293,
+   "lng": 77.69943,
    "store": "Apollo Pharmacy"
   },
   {
@@ -1925,6 +1918,13 @@
    "lat": 13.09942,
    "lng": 77.58913,
    "store": "Gold's Gym"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 13.02363,
+   "lng": 77.62987,
+   "store": "Blinkit"
   },
   {
    "provider": "apollo",
@@ -3231,6 +3231,13 @@
   {
    "provider": "apollo",
    "signal": "store",
+   "lat": 17.74744,
+   "lng": 83.21377,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
    "lat": 17.74873,
    "lng": 83.21942,
    "store": "Apollo Pharmacy"
@@ -3682,6 +3689,13 @@
    "lat": 19.05874,
    "lng": 72.83653,
    "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 19.05598,
+   "lng": 72.83337,
+   "store": "cult.fit"
   },
   {
    "provider": "golds",
