@@ -1,8 +1,8 @@
 {
  "collector": "areas",
- "ran_at": "2026-11-21T11:38:52Z",
+ "ran_at": "2026-12-01T18:47:51Z",
  "ok": true,
- "cities": 4551,
- "items": 18243,
+ "cities": 4550,
+ "items": 18169,
  "errors": []
 }
