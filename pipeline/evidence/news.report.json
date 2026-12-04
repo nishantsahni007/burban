@@ -1,8 +1,8 @@
 {
  "collector": "news",
- "ran_at": "2026-12-02T23:21:37Z",
+ "ran_at": "2026-12-04T02:31:57Z",
  "ok": true,
- "items": 82,
- "prev_items": 80,
+ "items": 84,
+ "prev_items": 82,
  "errors": []
 }
