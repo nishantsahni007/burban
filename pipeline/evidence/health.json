@@ -1,11 +1,11 @@
 {
- "at": "2026-12-08T12:26:47Z",
+ "at": "2026-12-09T13:50:41Z",
  "ok": true,
  "problems": [],
  "stats": {
   "cities": 4550,
   "areas": 18169,
   "cities_with_data": 1465,
-  "live_pairs": 46136
+  "live_pairs": 46141
  }
 }

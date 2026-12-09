@@ -1,8 +1,29 @@
 {
  "collector": "news",
- "ran_at": "2026-12-08T12:20:50Z",
+ "ran_at": "2026-12-09T13:48:02Z",
  "ok": true,
  "items": 84,
  "prev_items": 84,
- "errors": []
+ "errors": [
+  "blinkit: HTTP Error 503: Service Unavailable",
+  "zepto: HTTP Error 503: Service Unavailable",
+  "instamart: HTTP Error 503: Service Unavailable",
+  "fkmin: HTTP Error 503: Service Unavailable",
+  "bbnow: HTTP Error 503: Service Unavailable",
+  "bbnow: HTTP Error 503: Service Unavailable",
+  "amznow: HTTP Error 429: Too Many Requests",
+  "uc: HTTP Error 503: Service Unavailable",
+  "instahelp: HTTP Error 503: Service Unavailable",
+  "snabbit: HTTP Error 503: Service Unavailable",
+  "pronto: HTTP Error 503: Service Unavailable",
+  "pronto: HTTP Error 503: Service Unavailable",
+  "cult: HTTP Error 503: Service Unavailable",
+  "cult: HTTP Error 503: Service Unavailable",
+  "golds: HTTP Error 503: Service Unavailable",
+  "swiggy: HTTP Error 503: Service Unavailable",
+  "zomato: HTTP Error 503: Service Unavailable",
+  "apollo: HTTP Error 503: Service Unavailable",
+  "onemg: HTTP Error 503: Service Unavailable",
+  "airtel: HTTP Error 503: Service Unavailable"
+ ]
 }
