@@ -1,14 +1,11 @@
 {
  "collector": "places",
- "ran_at": "2026-12-07T11:05:57Z",
+ "ran_at": "2026-12-14T16:57:58Z",
  "ok": true,
- "items": 435,
- "prev_items": 552,
+ "items": 568,
+ "prev_items": 435,
  "errors": [
-  "stores tile 14,76 failed",
-  "stores tile 18,72 failed",
-  "stores tile 18,76 failed",
-  "stores tile 18,84 failed",
+  "stores tile 18,80 failed",
   "stores tile 22,68 failed",
   "stores tile 22,72 failed",
   "stores tile 22,76 failed",
@@ -24,6 +21,9 @@
   "stores tile 26,88 failed",
   "stores tile 26,92 failed",
   "stores tile 26,96 failed",
-  "stores tile 30,72 failed"
+  "stores tile 30,72 failed",
+  "stores tile 30,76 failed",
+  "stores tile 30,80 failed",
+  "stores tile 34,72 failed"
  ]
 }
