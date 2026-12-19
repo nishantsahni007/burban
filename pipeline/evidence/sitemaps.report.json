@@ -1,11 +1,10 @@
 {
  "collector": "sitemaps",
- "ran_at": "2026-12-18T07:15:05Z",
+ "ran_at": "2026-12-19T07:01:51Z",
  "ok": true,
- "items": 4020,
- "prev_items": 5262,
+ "items": 3585,
+ "prev_items": 4020,
  "errors": [
-  "www.swiggy.com: https://www.swiggy.com/dineout/sitemap/sitemap.xml.gz (ParseError)",
   "www.zomato.com: https://www.zomato.com/sitemap.xml (TimeoutError)",
   "www.actcorp.in: https://www.actcorp.in/sitemap.xml (HTTPError)"
  ]
