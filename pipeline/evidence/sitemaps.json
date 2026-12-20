@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-19T07:01:51Z",
+ "collected_at": "2026-12-20T07:05:28Z",
  "items": [
   {
    "provider": "bbnow",
@@ -51,19 +51,19 @@
   },
   {
    "provider": "uc",
-   "city": "shahpur-567268784",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/ahmedabad-plumbers-shahpur",
-   "pages": 48
-  },
-  {
-   "provider": "uc",
    "city": "khadki",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/pune-plumbers-khadki",
    "pages": 29
+  },
+  {
+   "provider": "uc",
+   "city": "shahpur-567268784",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/ahmedabad-plumbers-shahpur",
+   "pages": 48
   },
   {
    "provider": "uc",
@@ -83,19 +83,19 @@
   },
   {
    "provider": "uc",
-   "city": "anand",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/pune-plumbers-anand-nagar",
-   "pages": 399
-  },
-  {
-   "provider": "uc",
    "city": "anand-nagar",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/pune-plumbers-anand-nagar",
    "pages": 174
+  },
+  {
+   "provider": "uc",
+   "city": "anand",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/pune-plumbers-anand-nagar",
+   "pages": 399
   },
   {
    "provider": "uc",
@@ -131,14 +131,6 @@
   },
   {
    "provider": "uc",
-   "city": "raipur",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/raipur",
-   "pages": 39
-  },
-  {
-   "provider": "uc",
    "city": "raipur-1894237958",
    "area": null,
    "signal": "official_page",
@@ -148,6 +140,14 @@
   {
    "provider": "uc",
    "city": "raipur-1922034740",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/raipur",
+   "pages": 39
+  },
+  {
+   "provider": "uc",
+   "city": "raipur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/raipur",
@@ -243,14 +243,6 @@
   },
   {
    "provider": "uc",
-   "city": "aurangabad",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/aurangabad",
-   "pages": 2
-  },
-  {
-   "provider": "uc",
    "city": "aurangabad-6232848411",
    "area": null,
    "signal": "official_page",
@@ -260,6 +252,14 @@
   {
    "provider": "uc",
    "city": "aurangabad-1310391715",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/aurangabad",
+   "pages": 2
+  },
+  {
+   "provider": "uc",
+   "city": "aurangabad",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/aurangabad",
@@ -411,14 +411,6 @@
   },
   {
    "provider": "uc",
-   "city": "islampur",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-islampur-vimanapura",
-   "pages": 45
-  },
-  {
-   "provider": "uc",
    "city": "islampur-7184552255",
    "area": null,
    "signal": "official_page",
@@ -427,7 +419,7 @@
   },
   {
    "provider": "uc",
-   "city": "ishwarpur",
+   "city": "islampur-245745800",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-islampur-vimanapura",
@@ -435,7 +427,15 @@
   },
   {
    "provider": "uc",
-   "city": "islampur-245745800",
+   "city": "islampur",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-islampur-vimanapura",
+   "pages": 45
+  },
+  {
+   "provider": "uc",
+   "city": "ishwarpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-islampur-vimanapura",
@@ -475,7 +475,7 @@
   },
   {
    "provider": "uc",
-   "city": "attur-1805742512",
+   "city": "attur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-attur-layout-yelahanka-new-town",
@@ -483,7 +483,7 @@
   },
   {
    "provider": "uc",
-   "city": "attur",
+   "city": "attur-1805742512",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-attur-layout-yelahanka-new-town",
@@ -627,14 +627,6 @@
   },
   {
    "provider": "uc",
-   "city": "bilaspur-3039967803",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bilaspur",
-   "pages": 2
-  },
-  {
-   "provider": "uc",
    "city": "bilaspur",
    "area": null,
    "signal": "official_page",
@@ -644,6 +636,14 @@
   {
    "provider": "uc",
    "city": "bilaspur-299642899",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bilaspur",
+   "pages": 2
+  },
+  {
+   "provider": "uc",
+   "city": "bilaspur-3039967803",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bilaspur",
@@ -755,14 +755,6 @@
   },
   {
    "provider": "uc",
-   "city": "ramnagar-2272857281",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/kolkata-spa-at-home-chak-ramnagar",
-   "pages": 34
-  },
-  {
-   "provider": "uc",
    "city": "ramnagar-4228702768",
    "area": null,
    "signal": "official_page",
@@ -772,6 +764,14 @@
   {
    "provider": "uc",
    "city": "ramnagar-1349762817",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/kolkata-spa-at-home-chak-ramnagar",
+   "pages": 34
+  },
+  {
+   "provider": "uc",
+   "city": "ramnagar-2272857281",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-spa-at-home-chak-ramnagar",
@@ -859,14 +859,6 @@
   },
   {
    "provider": "uc",
-   "city": "sultanpur-10832342305",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/Sultanpur",
-   "pages": 101
-  },
-  {
-   "provider": "uc",
    "city": "sultanpur-11389857050",
    "area": null,
    "signal": "official_page",
@@ -875,7 +867,7 @@
   },
   {
    "provider": "uc",
-   "city": "sultanpur",
+   "city": "sultanpur-10832342305",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/Sultanpur",
@@ -884,6 +876,14 @@
   {
    "provider": "uc",
    "city": "sultanpur-1264298601",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/Sultanpur",
+   "pages": 101
+  },
+  {
+   "provider": "uc",
+   "city": "sultanpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/Sultanpur",
@@ -1027,7 +1027,7 @@
   },
   {
    "provider": "uc",
-   "city": "fatehpur",
+   "city": "fatehpur-245756696",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-plumbers-fatehpur-beri-new-delhi",
@@ -1035,7 +1035,7 @@
   },
   {
    "provider": "uc",
-   "city": "fatehpur-245756696",
+   "city": "fatehpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-plumbers-fatehpur-beri-new-delhi",
@@ -1099,7 +1099,7 @@
   },
   {
    "provider": "uc",
-   "city": "mansa",
+   "city": "mansa-2554499336",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-plumbers-mansa-ram-park-matiala-new-delhi",
@@ -1107,7 +1107,7 @@
   },
   {
    "provider": "uc",
-   "city": "mansa-2554499336",
+   "city": "mansa",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-plumbers-mansa-ram-park-matiala-new-delhi",
@@ -1363,7 +1363,7 @@
   },
   {
    "provider": "uc",
-   "city": "hassanpur",
+   "city": "hasanpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-mens-grooming-hasanpur",
@@ -1371,7 +1371,7 @@
   },
   {
    "provider": "uc",
-   "city": "hasanpur",
+   "city": "hassanpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-mens-grooming-hasanpur",
@@ -1603,7 +1603,15 @@
   },
   {
    "provider": "uc",
-   "city": "banda",
+   "city": "banda-913349688",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/hyderabad-electricians-yellamma-banda-kukatpally",
+   "pages": 15
+  },
+  {
+   "provider": "uc",
+   "city": "banda-572228626",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-electricians-yellamma-banda-kukatpally",
@@ -1619,15 +1627,7 @@
   },
   {
    "provider": "uc",
-   "city": "banda-913349688",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/hyderabad-electricians-yellamma-banda-kukatpally",
-   "pages": 15
-  },
-  {
-   "provider": "uc",
-   "city": "banda-572228626",
+   "city": "banda",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-electricians-yellamma-banda-kukatpally",
@@ -1771,7 +1771,7 @@
   },
   {
    "provider": "uc",
-   "city": "tanda",
+   "city": "tanda-245749636",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-carpenters-nadigada-tanda-miyapur",
@@ -1779,7 +1779,7 @@
   },
   {
    "provider": "uc",
-   "city": "tanda-245749636",
+   "city": "tanda",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-carpenters-nadigada-tanda-miyapur",
@@ -2163,14 +2163,6 @@
   },
   {
    "provider": "uc",
-   "city": "rajapur",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/kolkata-party-makeup-artist-east-rajapur-santoshpur",
-   "pages": 1
-  },
-  {
-   "provider": "uc",
    "city": "rajapur-245733024",
    "area": null,
    "signal": "official_page",
@@ -2179,7 +2171,15 @@
   },
   {
    "provider": "uc",
-   "city": "ramgarh-1777069797",
+   "city": "rajapur",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/kolkata-party-makeup-artist-east-rajapur-santoshpur",
+   "pages": 1
+  },
+  {
+   "provider": "uc",
+   "city": "ramgarh",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-party-makeup-artist-ramgarh-garia",
@@ -2195,6 +2195,14 @@
   },
   {
    "provider": "uc",
+   "city": "ramgarh-245757786",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/kolkata-party-makeup-artist-ramgarh-garia",
+   "pages": 1
+  },
+  {
+   "provider": "uc",
    "city": "ramgarh-7792590639",
    "area": null,
    "signal": "official_page",
@@ -2203,15 +2211,7 @@
   },
   {
    "provider": "uc",
-   "city": "ramgarh",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/kolkata-party-makeup-artist-ramgarh-garia",
-   "pages": 1
-  },
-  {
-   "provider": "uc",
-   "city": "ramgarh-245757786",
+   "city": "ramgarh-1777069797",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-party-makeup-artist-ramgarh-garia",
@@ -2283,7 +2283,7 @@
   },
   {
    "provider": "uc",
-   "city": "rampur",
+   "city": "rampur-3943760956",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-salon-at-home-rampur-santoshpur",
@@ -2291,7 +2291,7 @@
   },
   {
    "provider": "uc",
-   "city": "rampur-3943760956",
+   "city": "rampur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-salon-at-home-rampur-santoshpur",
@@ -2995,7 +2995,7 @@
   },
   {
    "provider": "uc",
-   "city": "vijayapura-245638671",
+   "city": "vijayapura",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/Vijayapura",
@@ -3003,7 +3003,7 @@
   },
   {
    "provider": "uc",
-   "city": "vijayapura",
+   "city": "vijayapura-245638671",
    "area": null,
    "signal": "official_page",
    "url": "https://www.urbancompany.com/Vijayapura",
@@ -3172,18 +3172,18 @@
   {
    "provider": "uc",
    "city": "ahmedabad",
-   "area": "ahmedabad-naroda",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/ahmedabad-plumbers-naroda",
-   "pages": 60
-  },
-  {
-   "provider": "uc",
-   "city": "ahmedabad",
    "area": "ahmedabad-nava-naroda",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/ahmedabad-plumbers-nava-naroda",
    "pages": 28
+  },
+  {
+   "provider": "uc",
+   "city": "ahmedabad",
+   "area": "ahmedabad-naroda",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/ahmedabad-plumbers-naroda",
+   "pages": 60
   },
   {
    "provider": "uc",
@@ -3468,6 +3468,14 @@
   {
    "provider": "uc",
    "city": "bengaluru",
+   "area": "bengaluru-gandhi-nagar",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-gandhi-nagar",
+   "pages": 56
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
    "area": "bengaluru-gandhinagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-gandhi-nagar",
@@ -3484,10 +3492,10 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-gandhi-nagar",
+   "area": "bengaluru-cooke-town",
    "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-gandhi-nagar",
-   "pages": 56
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-cooke-town",
+   "pages": 62
   },
   {
    "provider": "uc",
@@ -3500,10 +3508,10 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-cooke-town",
+   "area": "bengaluru-halasuru",
    "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-cooke-town",
-   "pages": 62
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-ulsoor",
+   "pages": 105
   },
   {
    "provider": "uc",
@@ -3512,14 +3520,6 @@
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-cambridge-layout-ulsoor",
    "pages": 17
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
-   "area": "bengaluru-halasuru",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-ulsoor",
-   "pages": 105
   },
   {
    "provider": "uc",
@@ -3540,18 +3540,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-aecs-layout",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-aecs-layout-singasandra",
-   "pages": 48
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-singasandra",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-singasandra",
    "pages": 63
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-aecs-layout",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-aecs-layout-singasandra",
+   "pages": 48
   },
   {
    "provider": "uc",
@@ -3652,18 +3652,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-mathikere",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-mathikere",
-   "pages": 128
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-hmt-layout",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-mens-grooming-hmt-layout",
    "pages": 51
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-mathikere",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-mathikere",
+   "pages": 128
   },
   {
    "provider": "uc",
@@ -3724,18 +3724,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-whitefield",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-whitefield",
-   "pages": 204
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-prithvi-layout",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-prithvi-layout-whitefield",
    "pages": 12
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-whitefield",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-whitefield",
+   "pages": 204
   },
   {
    "provider": "uc",
@@ -3788,18 +3788,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-devasandra",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-devasandra-layout",
-   "pages": 43
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-ashwath-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-ashwath-nagar-hbr-layout",
    "pages": 28
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-devasandra",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-devasandra-layout",
+   "pages": 43
   },
   {
    "provider": "uc",
@@ -3844,18 +3844,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-chandra-layout",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-chandra-layout",
-   "pages": 57
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-marathahalli",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-marathahalli",
    "pages": 96
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-chandra-layout",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-chandra-layout",
+   "pages": 57
   },
   {
    "provider": "uc",
@@ -3924,18 +3924,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-hennur-gardens",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-hennur-gardens",
-   "pages": 53
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-hennur",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-hennur-gardens",
    "pages": 54
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-hennur-gardens",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-hennur-gardens",
+   "pages": 53
   },
   {
    "provider": "uc",
@@ -3988,14 +3988,6 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-kacharakanahalli",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-kacharakanahalli",
-   "pages": 53
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-hbr-layout",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-hbr-layout",
@@ -4008,6 +4000,14 @@
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-hbr-layout-4th-block-hbr-layout",
    "pages": 37
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-kacharakanahalli",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-kacharakanahalli",
+   "pages": 53
   },
   {
    "provider": "uc",
@@ -4052,14 +4052,6 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-jeevanahalli",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-devara-jeevanahalli",
-   "pages": 32
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-cox-town",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-cox-town",
@@ -4068,10 +4060,10 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-coffee-board-layout",
+   "area": "bengaluru-jeevanahalli",
    "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-coffee-board-layout-nagavara",
-   "pages": 24
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-devara-jeevanahalli",
+   "pages": 32
   },
   {
    "provider": "uc",
@@ -4080,6 +4072,14 @@
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-hebbal-kempapura",
    "pages": 91
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-coffee-board-layout",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-coffee-board-layout-nagavara",
+   "pages": 24
   },
   {
    "provider": "uc",
@@ -4156,18 +4156,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-tasker-town",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-carpenters-tasker-town-shivaji-nagar",
-   "pages": 19
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-sivanchetti-gardens",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-sivanchetti-gardens",
    "pages": 63
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-tasker-town",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-carpenters-tasker-town-shivaji-nagar",
+   "pages": 19
   },
   {
    "provider": "uc",
@@ -4340,18 +4340,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-kaverappa-layout",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-kaverappa-layout-vasanth-nagar",
-   "pages": 12
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-vasanth-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-vasanth-nagar",
    "pages": 49
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-kaverappa-layout",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-kaverappa-layout-vasanth-nagar",
+   "pages": 12
   },
   {
    "provider": "uc",
@@ -4508,18 +4508,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-chandana-layout",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-chandana-layout-sunkadakatte",
-   "pages": 12
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-sunkadakatte",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-sunkadakatte",
    "pages": 42
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-chandana-layout",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-chandana-layout-sunkadakatte",
+   "pages": 12
   },
   {
    "provider": "uc",
@@ -4572,18 +4572,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-lake-city",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-lake-city-bommanahalli",
-   "pages": 12
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-bommanahalli",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-bommanahalli",
    "pages": 93
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-lake-city",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-lake-city-bommanahalli",
+   "pages": 12
   },
   {
    "provider": "uc",
@@ -4660,18 +4660,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-sagayapura",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-sagayapura-richards-town",
-   "pages": 12
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-richards-town",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-richards-town",
    "pages": 25
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-sagayapura",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-sagayapura-richards-town",
+   "pages": 12
   },
   {
    "provider": "uc",
@@ -4700,18 +4700,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-2nd-block",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-koramangala-2nd-block-koramangala",
-   "pages": 24
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-koramangala-2nd-block",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-koramangala-2nd-block-koramangala",
    "pages": 12
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-2nd-block",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-koramangala-2nd-block-koramangala",
+   "pages": 24
   },
   {
    "provider": "uc",
@@ -4724,18 +4724,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-vimanapura",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-vimanapura",
-   "pages": 50
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-vinayaka-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-vinayaka-nagar-vimanapura",
    "pages": 25
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-vimanapura",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-vimanapura",
+   "pages": 50
   },
   {
    "provider": "uc",
@@ -4748,18 +4748,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-raghavendra-colony",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-raghavendra-colony-chamrajpet",
-   "pages": 12
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-chamarajapete",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-chamrajpet",
    "pages": 27
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-raghavendra-colony",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-raghavendra-colony-chamrajpet",
+   "pages": 12
   },
   {
    "provider": "uc",
@@ -4844,7 +4844,7 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-sadananda-nagar",
+   "area": "bengaluru-ngef-layout",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-east-of-ngef-layout-bennigana-halli",
    "pages": 17
@@ -4852,7 +4852,7 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-ngef-layout",
+   "area": "bengaluru-sadananda-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-east-of-ngef-layout-bennigana-halli",
    "pages": 17
@@ -5468,18 +5468,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-nagapura",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-ro-repair-nagapura",
-   "pages": 19
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-mahalakshmipuram",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-nagapura",
    "pages": 33
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-nagapura",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-ro-repair-nagapura",
+   "pages": 19
   },
   {
    "provider": "uc",
@@ -5644,7 +5644,7 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-k-channasandra",
+   "area": "bengaluru-channasandra",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-k-channasandra",
    "pages": 13
@@ -5652,7 +5652,7 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-channasandra",
+   "area": "bengaluru-k-channasandra",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-k-channasandra",
    "pages": 13
@@ -5772,7 +5772,7 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-rpc-layout",
+   "area": "bengaluru-hampi-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-rpc-layout-vijayanagar",
    "pages": 13
@@ -5780,7 +5780,7 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-hampi-nagar",
+   "area": "bengaluru-rpc-layout",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-rpc-layout-vijayanagar",
    "pages": 13
@@ -5796,18 +5796,18 @@
   {
    "provider": "uc",
    "city": "bengaluru",
-   "area": "bengaluru-9th-block",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/bangalore-salon-at-home-jayanagara-9th-block-jp-nagar",
-   "pages": 26
-  },
-  {
-   "provider": "uc",
-   "city": "bengaluru",
    "area": "bengaluru-anjanapura-9th-block",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/bangalore-ro-repair-anjanapura-9th-block-anjanapura-township",
    "pages": 12
+  },
+  {
+   "provider": "uc",
+   "city": "bengaluru",
+   "area": "bengaluru-9th-block",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/bangalore-salon-at-home-jayanagara-9th-block-jp-nagar",
+   "pages": 26
   },
   {
    "provider": "uc",
@@ -8772,7 +8772,7 @@
   {
    "provider": "uc",
    "city": "ghaziabad",
-   "area": "ghaziabad-gaur-city",
+   "area": "ghaziabad-gaur-city-2",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-plumbers-gaur-city-2-ghaziabad",
    "pages": 18
@@ -8780,7 +8780,7 @@
   {
    "provider": "uc",
    "city": "ghaziabad",
-   "area": "ghaziabad-gaur-city-2",
+   "area": "ghaziabad-gaur-city",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/delhi-ncr-plumbers-gaur-city-2-ghaziabad",
    "pages": 18
@@ -9388,18 +9388,18 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-baba-nagar",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/hyderabad-spa-at-home-baba-nagar",
-   "pages": 22
-  },
-  {
-   "provider": "uc",
-   "city": "hyderabad",
    "area": "hyderabad-hafiz-baba-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-spa-at-home-hafiz-baba-nagar",
    "pages": 4
+  },
+  {
+   "provider": "uc",
+   "city": "hyderabad",
+   "area": "hyderabad-baba-nagar",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/hyderabad-spa-at-home-baba-nagar",
+   "pages": 22
   },
   {
    "provider": "uc",
@@ -9532,18 +9532,18 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-anand-nagar-colony",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/hyderabad-plumbers-anand-nagar-colony-himayat-sagar-village",
-   "pages": 8
-  },
-  {
-   "provider": "uc",
-   "city": "hyderabad",
    "area": "hyderabad-anand-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-anand-nagar-khairatabad",
    "pages": 21
+  },
+  {
+   "provider": "uc",
+   "city": "hyderabad",
+   "area": "hyderabad-anand-nagar-colony",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/hyderabad-plumbers-anand-nagar-colony-himayat-sagar-village",
+   "pages": 8
   },
   {
    "provider": "uc",
@@ -9884,7 +9884,7 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-sri-ram-nagar-colony",
+   "area": "hyderabad-sri-ram-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-sri-ram-nagar-colony-puppalguda",
    "pages": 26
@@ -9892,7 +9892,7 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-sri-ram-nagar",
+   "area": "hyderabad-sri-ram-nagar-colony",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-sri-ram-nagar-colony-puppalguda",
    "pages": 26
@@ -9940,18 +9940,18 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-deen-dayal-nagar",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/hyderabad-plumbers-deen-dayal-nagar-film-nagar",
-   "pages": 13
-  },
-  {
-   "provider": "uc",
-   "city": "hyderabad",
    "area": "hyderabad-film-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-film-nagar",
    "pages": 55
+  },
+  {
+   "provider": "uc",
+   "city": "hyderabad",
+   "area": "hyderabad-deen-dayal-nagar",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/hyderabad-plumbers-deen-dayal-nagar-film-nagar",
+   "pages": 13
   },
   {
    "provider": "uc",
@@ -10060,18 +10060,18 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-laxmi-nagar-colony",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/hyderabad-plumbers-laxmi-nagar-colony-kothapet",
-   "pages": 13
-  },
-  {
-   "provider": "uc",
-   "city": "hyderabad",
    "area": "hyderabad-laxmi-nagar",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-laxmi-nagar-ramanthapur",
    "pages": 27
+  },
+  {
+   "provider": "uc",
+   "city": "hyderabad",
+   "area": "hyderabad-laxmi-nagar-colony",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/hyderabad-plumbers-laxmi-nagar-colony-kothapet",
+   "pages": 13
   },
   {
    "provider": "uc",
@@ -10292,18 +10292,18 @@
   {
    "provider": "uc",
    "city": "hyderabad",
-   "area": "hyderabad-chanchalguda",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/hyderabad-plumbers-chanchalguda",
-   "pages": 26
-  },
-  {
-   "provider": "uc",
-   "city": "hyderabad",
    "area": "hyderabad-officers-colony",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-officers-colony-chanchalguda",
    "pages": 35
+  },
+  {
+   "provider": "uc",
+   "city": "hyderabad",
+   "area": "hyderabad-chanchalguda",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/hyderabad-plumbers-chanchalguda",
+   "pages": 26
   },
   {
    "provider": "uc",
@@ -10948,7 +10948,7 @@
   {
    "provider": "uc",
    "city": "secunderabad",
-   "area": "secunderabad-school",
+   "area": "secunderabad-vivekananda-colony",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-vivekananda-colony-bolarum-secunderabad",
    "pages": 14
@@ -10956,7 +10956,7 @@
   {
    "provider": "uc",
    "city": "secunderabad",
-   "area": "secunderabad-vivekananda-colony",
+   "area": "secunderabad-school",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/hyderabad-plumbers-vivekananda-colony-bolarum-secunderabad",
    "pages": 14
@@ -11756,7 +11756,7 @@
   {
    "provider": "uc",
    "city": "kolkata",
-   "area": "kolkata-ruby-park",
+   "area": "kolkata-ruby-park-east",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-salon-at-home-ruby-park-east-kasba",
    "pages": 3
@@ -11764,7 +11764,7 @@
   {
    "provider": "uc",
    "city": "kolkata",
-   "area": "kolkata-ruby-park-east",
+   "area": "kolkata-ruby-park",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/kolkata-salon-at-home-ruby-park-east-kasba",
    "pages": 3
@@ -11996,18 +11996,18 @@
   {
    "provider": "uc",
    "city": "mumbai",
-   "area": "mumbai-motilal-nagar-i",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/mumbai-plumbers-motilal-nagar-i-goregaon-west",
-   "pages": 16
-  },
-  {
-   "provider": "uc",
-   "city": "mumbai",
    "area": "mumbai-goregaon-west",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/mumbai-plumbers-goregaon-west",
    "pages": 232
+  },
+  {
+   "provider": "uc",
+   "city": "mumbai",
+   "area": "mumbai-motilal-nagar-i",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/mumbai-plumbers-motilal-nagar-i-goregaon-west",
+   "pages": 16
   },
   {
    "provider": "uc",
@@ -12300,18 +12300,18 @@
   {
    "provider": "uc",
    "city": "mumbai",
-   "area": "mumbai-andheri-west",
-   "signal": "official_page",
-   "url": "https://www.urbancompany.com/mumbai-plumbers-andheri-west",
-   "pages": 486
-  },
-  {
-   "provider": "uc",
-   "city": "mumbai",
    "area": "mumbai-lokhandwala-complex",
    "signal": "official_page",
    "url": "https://www.urbancompany.com/mumbai-plumbers-lokhandwala-complex-andheri-west",
    "pages": 16
+  },
+  {
+   "provider": "uc",
+   "city": "mumbai",
+   "area": "mumbai-andheri-west",
+   "signal": "official_page",
+   "url": "https://www.urbancompany.com/mumbai-plumbers-andheri-west",
+   "pages": 486
   },
   {
    "provider": "uc",
@@ -13827,7 +13827,7 @@
   },
   {
    "provider": "cult",
-   "city": "thane",
+   "city": "navi-mumbai",
    "area": null,
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/navi-mumbai-thane/test-gym/527",
@@ -13835,7 +13835,7 @@
   },
   {
    "provider": "cult",
-   "city": "navi-mumbai",
+   "city": "thane",
    "area": null,
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/navi-mumbai-thane/test-gym/527",
@@ -14203,7 +14203,15 @@
   },
   {
    "provider": "cult",
-   "city": "ramnagar",
+   "city": "ramnagar-4228702768",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.cult.fit/cult/cult-pass/hyderabad/cult-neo-gym-ramnagar/2896",
+   "pages": 1
+  },
+  {
+   "provider": "cult",
+   "city": "ramnagar-1349762817",
    "area": null,
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/hyderabad/cult-neo-gym-ramnagar/2896",
@@ -14219,15 +14227,7 @@
   },
   {
    "provider": "cult",
-   "city": "ramnagar-4228702768",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.cult.fit/cult/cult-pass/hyderabad/cult-neo-gym-ramnagar/2896",
-   "pages": 1
-  },
-  {
-   "provider": "cult",
-   "city": "ramnagar-1349762817",
+   "city": "ramnagar",
    "area": null,
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/hyderabad/cult-neo-gym-ramnagar/2896",
@@ -14572,18 +14572,18 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-chandra-layout",
-   "signal": "official_page",
-   "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-chandra-layout-maruthi-nagar/2846",
-   "pages": 2
-  },
-  {
-   "provider": "cult",
-   "city": "bengaluru",
    "area": "bengaluru-maruthi-nagar",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-chandra-layout-maruthi-nagar/2846",
    "pages": 1
+  },
+  {
+   "provider": "cult",
+   "city": "bengaluru",
+   "area": "bengaluru-chandra-layout",
+   "signal": "official_page",
+   "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-chandra-layout-maruthi-nagar/2846",
+   "pages": 2
   },
   {
    "provider": "cult",
@@ -14676,7 +14676,7 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-kothanur",
+   "area": "bengaluru-hennur-gardens",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-hennur-gardens-earlier-kothanur/1385",
    "pages": 1
@@ -14684,7 +14684,7 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-hennur-gardens",
+   "area": "bengaluru-kothanur",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-hennur-gardens-earlier-kothanur/1385",
    "pages": 1
@@ -14732,18 +14732,18 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-jp-nagar",
-   "signal": "official_page",
-   "url": "https://www.cult.fit/cult/cult-pass/bangalore/hrx-gym-jp-nagar/644",
-   "pages": 5
-  },
-  {
-   "provider": "cult",
-   "city": "bengaluru",
    "area": "bengaluru-jp-nagar-3rd-phase",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-jp-nagar-3rd-phase/1733",
    "pages": 1
+  },
+  {
+   "provider": "cult",
+   "city": "bengaluru",
+   "area": "bengaluru-jp-nagar",
+   "signal": "official_page",
+   "url": "https://www.cult.fit/cult/cult-pass/bangalore/hrx-gym-jp-nagar/644",
+   "pages": 5
   },
   {
    "provider": "cult",
@@ -14780,18 +14780,18 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-kalyan-nagar",
-   "signal": "official_page",
-   "url": "https://www.cult.fit/cult/cult-pass/bangalore/golds-gym-kalyan-nagar/388",
-   "pages": 2
-  },
-  {
-   "provider": "cult",
-   "city": "bengaluru",
    "area": "bengaluru-5th-block",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-gym-kalyan-nagar-5th-block/562",
    "pages": 1
+  },
+  {
+   "provider": "cult",
+   "city": "bengaluru",
+   "area": "bengaluru-kalyan-nagar",
+   "signal": "official_page",
+   "url": "https://www.cult.fit/cult/cult-pass/bangalore/golds-gym-kalyan-nagar/388",
+   "pages": 2
   },
   {
    "provider": "cult",
@@ -15404,7 +15404,7 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-byrasandra",
+   "area": "bengaluru-kaval-byrasandra",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-neo-gym-kaval-byrasandra/2580",
    "pages": 1
@@ -15412,7 +15412,7 @@
   {
    "provider": "cult",
    "city": "bengaluru",
-   "area": "bengaluru-kaval-byrasandra",
+   "area": "bengaluru-byrasandra",
    "signal": "official_page",
    "url": "https://www.cult.fit/cult/cult-pass/bangalore/cult-neo-gym-kaval-byrasandra/2580",
    "pages": 1
@@ -15463,7 +15463,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/agra/jeoni-mandi-restaurants",
-   "pages": 1511
+   "pages": 1508
   },
   {
    "provider": "swiggy",
@@ -15487,7 +15487,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/paldi-restaurants",
-   "pages": 16207
+   "pages": 16199
   },
   {
    "provider": "swiggy",
@@ -15503,7 +15503,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/amritsar/dal-dish-restaurants",
-   "pages": 2851
+   "pages": 2845
   },
   {
    "provider": "swiggy",
@@ -15511,15 +15511,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/aurangabad/dal-dish-restaurants",
-   "pages": 1009
-  },
-  {
-   "provider": "swiggy",
-   "city": "aurangabad",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/aurangabad/dal-dish-restaurants",
-   "pages": 1009
+   "pages": 1010
   },
   {
    "provider": "swiggy",
@@ -15527,7 +15519,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/aurangabad/dal-dish-restaurants",
-   "pages": 1009
+   "pages": 1010
   },
   {
    "provider": "swiggy",
@@ -15535,7 +15527,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/aurangabad/dal-dish-restaurants",
-   "pages": 1009
+   "pages": 1010
+  },
+  {
+   "provider": "swiggy",
+   "city": "aurangabad",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/city/aurangabad/dal-dish-restaurants",
+   "pages": 1010
   },
   {
    "provider": "swiggy",
@@ -15543,7 +15543,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/hsr-restaurants",
-   "pages": 79609
+   "pages": 79531
   },
   {
    "provider": "swiggy",
@@ -15551,7 +15551,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bhopal/kopal-restaurants",
-   "pages": 3398
+   "pages": 3389
   },
   {
    "provider": "swiggy",
@@ -15559,7 +15559,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bhubaneswar/bbq-restaurants",
-   "pages": 2931
+   "pages": 2932
   },
   {
    "provider": "swiggy",
@@ -15567,7 +15567,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/kharar-restaurants",
-   "pages": 7979
+   "pages": 7939
   },
   {
    "provider": "swiggy",
@@ -15575,7 +15575,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/coimbatore/hopes-restaurants",
-   "pages": 4782
+   "pages": 4779
   },
   {
    "provider": "swiggy",
@@ -15583,7 +15583,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/dehradun/majra-restaurants",
-   "pages": 3302
+   "pages": 3307
   },
   {
    "provider": "swiggy",
@@ -15591,7 +15591,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/ina-restaurants",
-   "pages": 46098
+   "pages": 46104
   },
   {
    "provider": "swiggy",
@@ -15607,7 +15607,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/gurgaon/bbq-restaurants",
-   "pages": 15873
+   "pages": 15882
   },
   {
    "provider": "swiggy",
@@ -15615,7 +15615,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/guwahati/ambari-restaurants",
-   "pages": 2310
+   "pages": 2311
   },
   {
    "provider": "swiggy",
@@ -15623,7 +15623,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/abids-restaurants",
-   "pages": 56236
+   "pages": 56231
   },
   {
    "provider": "swiggy",
@@ -15631,7 +15631,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/indore/rau-restaurants",
-   "pages": 5213
+   "pages": 5209
   },
   {
    "provider": "swiggy",
@@ -15639,7 +15639,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jaipur/kukas-restaurants",
-   "pages": 10761
+   "pages": 10748
   },
   {
    "provider": "swiggy",
@@ -15647,7 +15647,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kanpur/barra-restaurants",
-   "pages": 2766
+   "pages": 2760
   },
   {
    "provider": "swiggy",
@@ -15655,7 +15655,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kochi/aluva-restaurants",
-   "pages": 6974
+   "pages": 6972
   },
   {
    "provider": "swiggy",
@@ -15663,7 +15663,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kolkata/elgin-restaurants",
-   "pages": 24167
+   "pages": 24163
   },
   {
    "provider": "swiggy",
@@ -15671,15 +15671,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/lucknow/chowk-restaurants",
-   "pages": 7185
+   "pages": 7190
   },
   {
    "provider": "swiggy",
    "city": "ludhiana",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/city/ludhiana/pau-restaurants",
-   "pages": 2688
+   "url": "https://www.swiggy.com/city/ludhiana/dugri-restaurants",
+   "pages": 2686
   },
   {
    "provider": "swiggy",
@@ -15695,7 +15695,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/diva-restaurants",
-   "pages": 83684
+   "pages": 83553
   },
   {
    "provider": "swiggy",
@@ -15711,7 +15711,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mysore/mandya-restaurants",
-   "pages": 2851
+   "pages": 2844
   },
   {
    "provider": "swiggy",
@@ -15719,7 +15719,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nagpur/wadi-restaurants",
-   "pages": 4847
+   "pages": 4842
   },
   {
    "provider": "swiggy",
@@ -15727,7 +15727,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/nashik/bbq-restaurants",
-   "pages": 2870
+   "pages": 2869
   },
   {
    "provider": "swiggy",
@@ -15735,7 +15735,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/noida/bbq-restaurants",
-   "pages": 18894
+   "pages": 18925
   },
   {
    "provider": "swiggy",
@@ -15751,7 +15751,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/pondicherry/thai-restaurants",
-   "pages": 1509
+   "pages": 1511
   },
   {
    "provider": "swiggy",
@@ -15767,7 +15767,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/surat/athwa-restaurants",
-   "pages": 5097
+   "pages": 5095
   },
   {
    "provider": "swiggy",
@@ -15775,7 +15775,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/thiruvananthapuram/bbq-restaurants",
-   "pages": 1434
+   "pages": 1435
   },
   {
    "provider": "swiggy",
@@ -15783,7 +15783,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/udaipur/bari-restaurants",
-   "pages": 4171
+   "pages": 4153
   },
   {
    "provider": "swiggy",
@@ -15791,7 +15791,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/udaipur/bari-restaurants",
-   "pages": 4174
+   "pages": 4156
   },
   {
    "provider": "swiggy",
@@ -15799,7 +15799,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/udaipur/bari-restaurants",
-   "pages": 4171
+   "pages": 4153
   },
   {
    "provider": "swiggy",
@@ -15807,7 +15807,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/vadodara/bhayli-restaurants",
-   "pages": 4665
+   "pages": 4668
   },
   {
    "provider": "swiggy",
@@ -15815,7 +15815,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/varanasi/lanka-restaurants",
-   "pages": 2523
+   "pages": 2520
   },
   {
    "provider": "swiggy",
@@ -15823,7 +15823,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/vijayawada/krishna-restaurants",
-   "pages": 2175
+   "pages": 2172
   },
   {
    "provider": "swiggy",
@@ -15831,7 +15831,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/vizag/bbq-restaurants",
-   "pages": 3012
+   "pages": 3005
   },
   {
    "provider": "swiggy",
@@ -15851,7 +15851,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "shahganj",
+   "city": "shahganj-2139197038",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/agra/shahganj/pizza-restaurants",
@@ -15859,7 +15859,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "shahganj-2139197038",
+   "city": "shahganj",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/agra/shahganj/pizza-restaurants",
@@ -15871,7 +15871,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/agra/sikandra/asian-restaurants",
-   "pages": 147
+   "pages": 148
   },
   {
    "provider": "swiggy",
@@ -15887,7 +15887,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/bhadra-restaurants",
-   "pages": 5
+   "pages": 4
   },
   {
    "provider": "swiggy",
@@ -15903,7 +15903,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/vadodara/gokul-nagar-restaurants",
-   "pages": 226
+   "pages": 223
   },
   {
    "provider": "swiggy",
@@ -15919,7 +15919,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jodhpur/basni-restaurants",
-   "pages": 2201
+   "pages": 2200
   },
   {
    "provider": "swiggy",
@@ -15951,7 +15951,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/shahpur-restaurants",
-   "pages": 38
+   "pages": 37
   },
   {
    "provider": "swiggy",
@@ -15959,7 +15959,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/shahpur-restaurants",
-   "pages": 38
+   "pages": 37
   },
   {
    "provider": "swiggy",
@@ -15967,7 +15967,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ajmer/asian-restaurants",
-   "pages": 815
+   "pages": 814
   },
   {
    "provider": "swiggy",
@@ -15983,7 +15983,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/amritsar/katra-ahluwalia-restaurants",
-   "pages": 20
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -16015,7 +16015,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/bidadi/north-indian-restaurants",
-   "pages": 45
+   "pages": 42
   },
   {
    "provider": "swiggy",
@@ -16038,8 +16038,8 @@
    "city": "doddaballapura",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/city/bangalore/doddaballapura-restaurants",
-   "pages": 18
+   "url": "https://www.swiggy.com/dineout/doddaballapura/pizza-restaurants",
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -16047,7 +16047,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/hoskote-restaurants",
-   "pages": 473
+   "pages": 476
   },
   {
    "provider": "swiggy",
@@ -16095,7 +16095,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mysore/vijayanagar-restaurants",
-   "pages": 1188
+   "pages": 1185
   },
   {
    "provider": "swiggy",
@@ -16119,7 +16119,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/dwarka-restaurants",
-   "pages": 1174
+   "pages": 1175
   },
   {
    "provider": "swiggy",
@@ -16175,7 +16175,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/central-goa/panjim-restaurants",
-   "pages": 4425
+   "pages": 4424
   },
   {
    "provider": "swiggy",
@@ -16207,7 +16207,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/central-goa/margao/ajs-205436/dineout",
-   "pages": 898
+   "pages": 895
   },
   {
    "provider": "swiggy",
@@ -16223,7 +16223,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/central-goa/ponda-restaurants",
-   "pages": 386
+   "pages": 385
   },
   {
    "provider": "swiggy",
@@ -16243,19 +16243,19 @@
   },
   {
    "provider": "swiggy",
-   "city": "dera-bassi",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/chandigarh/dera-bassi-restaurants",
-   "pages": 68
-  },
-  {
-   "provider": "swiggy",
    "city": "bassi-1005825825",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/dera-bassi-restaurants",
    "pages": 71
+  },
+  {
+   "provider": "swiggy",
+   "city": "dera-bassi",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/city/chandigarh/dera-bassi-restaurants",
+   "pages": 68
   },
   {
    "provider": "swiggy",
@@ -16271,11 +16271,11 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/north-mohali-restaurants",
-   "pages": 2703
+   "pages": 2706
   },
   {
    "provider": "swiggy",
-   "city": "kharar",
+   "city": "kharar-1430574879",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/kharar-restaurants",
@@ -16283,7 +16283,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "kharar-1430574879",
+   "city": "kharar",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/kharar-restaurants",
@@ -16311,7 +16311,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/panchkula/veg-restaurants",
-   "pages": 592
+   "pages": 591
   },
   {
    "provider": "swiggy",
@@ -16399,7 +16399,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/dehradun/karanpur-restaurants",
-   "pages": 27
+   "pages": 28
   },
   {
    "provider": "swiggy",
@@ -16407,7 +16407,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/anand/pizza-restaurants",
-   "pages": 741
+   "pages": 739
   },
   {
    "provider": "swiggy",
@@ -16415,7 +16415,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/delhi/badarpur/beverages-restaurants",
-   "pages": 36
+   "pages": 37
   },
   {
    "provider": "swiggy",
@@ -16427,7 +16427,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "chhatarpur",
+   "city": "chhatarpur-245721929",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/chhatarpur-restaurants",
@@ -16435,7 +16435,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "chhatarpur-245721929",
+   "city": "chhatarpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/chhatarpur-restaurants",
@@ -16463,7 +16463,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/pune/undri/mughal-sarai-539162/dineout",
-   "pages": 23
+   "pages": 24
   },
   {
    "provider": "swiggy",
@@ -16471,7 +16471,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/pune/undri/mughal-sarai-539162/dineout",
-   "pages": 23
+   "pages": 24
   },
   {
    "provider": "swiggy",
@@ -16523,14 +16523,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "sultanpur-10832342305",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/delhi/sultanpur-restaurants",
-   "pages": 21
-  },
-  {
-   "provider": "swiggy",
    "city": "sultanpur-11389857050",
    "area": null,
    "signal": "official_page",
@@ -16539,7 +16531,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "sultanpur",
+   "city": "sultanpur-10832342305",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/sultanpur-restaurants",
@@ -16548,6 +16540,14 @@
   {
    "provider": "swiggy",
    "city": "sultanpur-1264298601",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/city/delhi/sultanpur-restaurants",
+   "pages": 21
+  },
+  {
+   "provider": "swiggy",
+   "city": "sultanpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/sultanpur-restaurants",
@@ -16567,7 +16567,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/faridabad/nit-restaurants",
-   "pages": 4712
+   "pages": 4711
   },
   {
    "provider": "swiggy",
@@ -16691,7 +16691,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "shahpura-6548188185",
+   "city": "shahpura",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jaipur/shahpura-hotels-landmark-restaurants-dineout",
@@ -16699,7 +16699,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "shahpura",
+   "city": "shahpura-6548188185",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jaipur/shahpura-hotels-landmark-restaurants-dineout",
@@ -16719,7 +16719,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jalandhar/phagwara-restaurants",
-   "pages": 1286
+   "pages": 1291
   },
   {
    "provider": "swiggy",
@@ -16734,8 +16734,8 @@
    "city": "phagwara",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/city/jalandhar/phagwara-restaurants",
-   "pages": 74
+   "url": "https://www.swiggy.com/dineout/phagwara/pizza-restaurants",
+   "pages": 75
   },
   {
    "provider": "swiggy",
@@ -16823,7 +16823,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kanpur/shuklaganj-restaurants",
-   "pages": 27
+   "pages": 26
   },
   {
    "provider": "swiggy",
@@ -16887,7 +16887,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kolkata/barasat/asian-restaurants",
-   "pages": 447
+   "pages": 454
   },
   {
    "provider": "swiggy",
@@ -16903,7 +16903,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kolkata/salt-lake-restaurants",
-   "pages": 1500
+   "pages": 1492
   },
   {
    "provider": "swiggy",
@@ -16935,7 +16935,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kolkata/howrah/asian-restaurants",
-   "pages": 719
+   "pages": 721
   },
   {
    "provider": "swiggy",
@@ -16943,7 +16943,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kolkata/kasba-restaurants",
-   "pages": 70
+   "pages": 67
   },
   {
    "provider": "swiggy",
@@ -16966,8 +16966,8 @@
    "city": "new-town",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/kolkata/new-town/sen5es-1146112/dineout",
-   "pages": 83
+   "url": "https://www.swiggy.com/dineout/kolkata/new-town/pizza-restaurants",
+   "pages": 84
   },
   {
    "provider": "swiggy",
@@ -17046,8 +17046,8 @@
    "city": "boisar",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/mumbai/boisar/frenzy-724376/dineout",
-   "pages": 157
+   "url": "https://www.swiggy.com/dineout/boisar/pizza-restaurants",
+   "pages": 158
   },
   {
    "provider": "swiggy",
@@ -17075,14 +17075,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "panvel",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/mumbai/panvel/kfc-49513/dineout",
-   "pages": 917
-  },
-  {
-   "provider": "swiggy",
    "city": "pokaran",
    "area": null,
    "signal": "official_page",
@@ -17095,7 +17087,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/thane-west-restaurants",
-   "pages": 3950
+   "pages": 3938
+  },
+  {
+   "provider": "swiggy",
+   "city": "tirupati",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/tirupati/pizza-restaurants",
+   "pages": 411
   },
   {
    "provider": "swiggy",
@@ -17111,7 +17111,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mussoorie/landour-restaurants",
-   "pages": 366
+   "pages": 365
   },
   {
    "provider": "swiggy",
@@ -17127,7 +17127,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nagpur/amravati-road-restaurants",
-   "pages": 180
+   "pages": 179
   },
   {
    "provider": "swiggy",
@@ -17151,7 +17151,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nagpur/wardha-road-restaurants",
-   "pages": 47
+   "pages": 46
   },
   {
    "provider": "swiggy",
@@ -17163,7 +17163,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "gangapur-11286428222",
+   "city": "gangapur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nashik/gangapur-road-restaurants",
@@ -17171,7 +17171,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "gangapur",
+   "city": "gangapur-11286428222",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nashik/gangapur-road-restaurants",
@@ -17191,7 +17191,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida-1/ghaziabad-restaurants",
-   "pages": 50
+   "pages": 51
   },
   {
    "provider": "swiggy",
@@ -17199,15 +17199,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida-1/greater-noida-restaurants",
-   "pages": 1593
+   "pages": 1596
   },
   {
    "provider": "swiggy",
    "city": "hajipur",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/patna/hajipur/gokul-202469/dineout",
-   "pages": 49
+   "url": "https://www.swiggy.com/dineout/hajipur/pizza-restaurants",
+   "pages": 50
   },
   {
    "provider": "swiggy",
@@ -17303,7 +17303,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/pune/koregaon-park-restaurants",
-   "pages": 621
+   "pages": 612
   },
   {
    "provider": "swiggy",
@@ -17319,7 +17319,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/pune/nanded/north-indian-restaurants",
-   "pages": 14
+   "pages": 15
   },
   {
    "provider": "swiggy",
@@ -17343,7 +17343,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/pune/senapati-bapat-road/pizza-restaurants",
-   "pages": 38
+   "pages": 39
   },
   {
    "provider": "swiggy",
@@ -17371,11 +17371,11 @@
   },
   {
    "provider": "swiggy",
-   "city": "raipur",
+   "city": "raipur-1922034740",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/raipur/kota-restaurants",
-   "pages": 1287
+   "pages": 1288
   },
   {
    "provider": "swiggy",
@@ -17383,15 +17383,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/raipur/kota-restaurants",
-   "pages": 1287
+   "pages": 1288
   },
   {
    "provider": "swiggy",
-   "city": "raipur-1922034740",
+   "city": "raipur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/raipur/kota-restaurants",
-   "pages": 1287
+   "pages": 1288
   },
   {
    "provider": "swiggy",
@@ -17407,7 +17407,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/rajkot/asian-restaurants",
-   "pages": 1150
+   "pages": 1149
   },
   {
    "provider": "swiggy",
@@ -17431,7 +17431,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/shillong/jaiwai-restaurants",
-   "pages": 368
+   "pages": 370
   },
   {
    "provider": "swiggy",
@@ -17447,7 +17447,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/siliguri/bbq-restaurants",
-   "pages": 1976
+   "pages": 1975
   },
   {
    "provider": "swiggy",
@@ -17455,7 +17455,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/sinnar/veg-restaurants",
-   "pages": 7
+   "pages": 8
   },
   {
    "provider": "swiggy",
@@ -17479,7 +17479,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/udaipur/dakan-kotra-restaurants/insta-worthy-restaurants-dineout",
-   "pages": 4
+   "pages": 3
   },
   {
    "provider": "swiggy",
@@ -17487,7 +17487,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/udaipur/dakan-kotra-restaurants/insta-worthy-restaurants-dineout",
-   "pages": 4
+   "pages": 3
   },
   {
    "provider": "swiggy",
@@ -17563,11 +17563,75 @@
   },
   {
    "provider": "swiggy",
+   "city": "arakkonam",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/arakkonam/pizza-restaurants",
+   "pages": 7
+  },
+  {
+   "provider": "swiggy",
+   "city": "bahadurgarh",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/bahadurgarh/pizza-restaurants",
+   "pages": 14
+  },
+  {
+   "provider": "swiggy",
+   "city": "bantwal",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/bantwal/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "bardoli",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/bardoli/pizza-restaurants",
+   "pages": 4
+  },
+  {
+   "provider": "swiggy",
    "city": "bareilly",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bareilly/south-indian-restaurants",
    "pages": 439
+  },
+  {
+   "provider": "swiggy",
+   "city": "bavla",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/bavla/pizza-restaurants",
+   "pages": 4
+  },
+  {
+   "provider": "swiggy",
+   "city": "belagavi",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/belgaum/pizza-restaurants",
+   "pages": 106
+  },
+  {
+   "provider": "swiggy",
+   "city": "bhiwadi",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/bhiwadi/pizza-restaurants",
+   "pages": 125
+  },
+  {
+   "provider": "swiggy",
+   "city": "chakdaha",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/chakdaha/pizza-restaurants",
+   "pages": 1
   },
   {
    "provider": "swiggy",
@@ -17582,8 +17646,24 @@
    "city": "datia",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/dineout/datia/chinese-restaurants",
-   "pages": 2
+   "url": "https://www.swiggy.com/dineout/datia/pizza-restaurants",
+   "pages": 3
+  },
+  {
+   "provider": "swiggy",
+   "city": "dewas",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/dewas/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "fatehgarh-sahib",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/fatehgarh-sahib/pizza-restaurants",
+   "pages": 1
   },
   {
    "provider": "swiggy",
@@ -17599,7 +17679,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/gwalior/asian-restaurants",
-   "pages": 236
+   "pages": 242
+  },
+  {
+   "provider": "swiggy",
+   "city": "habra",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/habra/pizza-restaurants",
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -17627,11 +17715,35 @@
   },
   {
    "provider": "swiggy",
+   "city": "jhansi",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/jhansi/pizza-restaurants",
+   "pages": 124
+  },
+  {
+   "provider": "swiggy",
+   "city": "kanchrapara",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/kanchrapara/pizza-restaurants",
+   "pages": 4
+  },
+  {
+   "provider": "swiggy",
+   "city": "kapurthala",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/kapurthala/pizza-restaurants",
+   "pages": 7
+  },
+  {
+   "provider": "swiggy",
    "city": "khopoli",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/dineout/khopoli/chinese-restaurants",
-   "pages": 12
+   "url": "https://www.swiggy.com/dineout/khopoli/pizza-restaurants",
+   "pages": 13
   },
   {
    "provider": "swiggy",
@@ -17647,7 +17759,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kozhikode/kebab-restaurants",
-   "pages": 443
+   "pages": 452
   },
   {
    "provider": "swiggy",
@@ -17655,7 +17767,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kurali/thai-restaurants",
-   "pages": 6
+   "pages": 7
   },
   {
    "provider": "swiggy",
@@ -17663,7 +17775,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/madurai/asian-restaurants",
-   "pages": 4319
+   "pages": 4323
   },
   {
    "provider": "swiggy",
@@ -17671,7 +17783,15 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/manipal/kebab-restaurants",
-   "pages": 211
+   "pages": 212
+  },
+  {
+   "provider": "swiggy",
+   "city": "mathura",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/mathura/pizza-restaurants",
+   "pages": 192
   },
   {
    "provider": "swiggy",
@@ -17683,11 +17803,51 @@
   },
   {
    "provider": "swiggy",
+   "city": "modinagar",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/modinagar/pizza-restaurants",
+   "pages": 52
+  },
+  {
+   "provider": "swiggy",
+   "city": "mughalsarai",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/mughalsarai/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "nabha",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/nabha/pizza-restaurants",
+   "pages": 8
+  },
+  {
+   "provider": "swiggy",
+   "city": "nakodar",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/nakodar/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "navi-mumbai",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/navi-mumbai/pizza-restaurants",
+   "pages": 109
+  },
+  {
+   "provider": "swiggy",
    "city": "nelamangala",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/dineout/nelamangala/biryani-restaurants",
-   "pages": 15
+   "url": "https://www.swiggy.com/dineout/nelamangala/pizza-restaurants",
+   "pages": 16
   },
   {
    "provider": "swiggy",
@@ -17695,7 +17855,47 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/panipat/asian-restaurants",
-   "pages": 804
+   "pages": 805
+  },
+  {
+   "provider": "swiggy",
+   "city": "pilkhuwa",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/pilkhuwa/pizza-restaurants",
+   "pages": 7
+  },
+  {
+   "provider": "swiggy",
+   "city": "pimpri-chinchwad",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/pimpri-chinchwad/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "pinjore",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/pinjore-city/pizza-restaurants",
+   "pages": 7
+  },
+  {
+   "provider": "swiggy",
+   "city": "puttur",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/puttur-ap/pizza-restaurants",
+   "pages": 4
+  },
+  {
+   "provider": "swiggy",
+   "city": "puttur-312851862",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/puttur-ap/pizza-restaurants",
+   "pages": 4
   },
   {
    "provider": "swiggy",
@@ -17707,7 +17907,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramanagara-718889046",
+   "city": "ramanagara",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ramanagara/south-indian-restaurants",
@@ -17715,7 +17915,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramanagara",
+   "city": "ramanagara-718889046",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ramanagara/south-indian-restaurants",
@@ -17726,8 +17926,8 @@
    "city": "rishikesh",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/dineout/rishikesh/chinese-restaurants",
-   "pages": 297
+   "url": "https://www.swiggy.com/dineout/rishikesh/pizza-restaurants",
+   "pages": 298
   },
   {
    "provider": "swiggy",
@@ -17736,6 +17936,22 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/rohtak/south-indian-restaurants",
    "pages": 130
+  },
+  {
+   "provider": "swiggy",
+   "city": "roorkee",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/roorkee/pizza-restaurants",
+   "pages": 16
+  },
+  {
+   "provider": "swiggy",
+   "city": "rupnagar",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/ropar/pizza-restaurants",
+   "pages": 4
   },
   {
    "provider": "swiggy",
@@ -17751,7 +17967,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/salem/bbq-restaurants",
-   "pages": 479
+   "pages": 476
   },
   {
    "provider": "swiggy",
@@ -17767,7 +17983,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/singur/momos-restaurants",
-   "pages": 6
+   "pages": 7
   },
   {
    "provider": "swiggy",
@@ -17790,8 +18006,24 @@
    "city": "ujjain",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/dineout/ujjain/indian-restaurants",
-   "pages": 193
+   "url": "https://www.swiggy.com/dineout/ujjain/pizza-restaurants",
+   "pages": 194
+  },
+  {
+   "provider": "swiggy",
+   "city": "unnao",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/unnao/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "valsad",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/valsad/pizza-restaurants",
+   "pages": 4
   },
   {
    "provider": "swiggy",
@@ -17843,14 +18075,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "silchar",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/silchar/avighna-restaurants-hailakandi-road-kanakpur-rest231892",
-   "pages": 1
-  },
-  {
-   "provider": "swiggy",
    "city": "hailakandi",
    "area": null,
    "signal": "official_page",
@@ -17859,11 +18083,11 @@
   },
   {
    "provider": "swiggy",
-   "city": "bilaspur-3039967803",
+   "city": "silchar",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bilaspur/telipara/chai-kaapi-1359342/dineout",
-   "pages": 10
+   "url": "https://www.swiggy.com/city/silchar/avighna-restaurants-hailakandi-road-kanakpur-rest231892",
+   "pages": 1
   },
   {
    "provider": "swiggy",
@@ -17876,6 +18100,14 @@
   {
    "provider": "swiggy",
    "city": "bilaspur-299642899",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/bilaspur/telipara/chai-kaapi-1359342/dineout",
+   "pages": 10
+  },
+  {
+   "provider": "swiggy",
+   "city": "bilaspur-3039967803",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bilaspur/telipara/chai-kaapi-1359342/dineout",
@@ -17904,14 +18136,6 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/rourkela/the-royal-restaurants-civil-township-rest463319",
    "pages": 1
-  },
-  {
-   "provider": "swiggy",
-   "city": "nabha",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/sangrur/nabha-gate/star-light-467339/dineout",
-   "pages": 7
   },
   {
    "provider": "swiggy",
@@ -17987,14 +18211,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "gandhidham",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/gandhidham/k-g-n-restaurants-siddhi-vinayak-a-anjar-rest679451",
-   "pages": 5
-  },
-  {
-   "provider": "swiggy",
    "city": "anjar",
    "area": null,
    "signal": "official_page",
@@ -18003,11 +18219,11 @@
   },
   {
    "provider": "swiggy",
-   "city": "tirupati",
+   "city": "gandhidham",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/kolkata/garia/tirupati-218246/dineout",
-   "pages": 409
+   "url": "https://www.swiggy.com/city/gandhidham/k-g-n-restaurants-siddhi-vinayak-a-anjar-rest679451",
+   "pages": 5
   },
   {
    "provider": "swiggy",
@@ -18051,27 +18267,11 @@
   },
   {
    "provider": "swiggy",
-   "city": "mathura",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/pune/pune/mathura-veg-1333444/dineout",
-   "pages": 191
-  },
-  {
-   "provider": "swiggy",
    "city": "bolpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bolpur/shantiniketan/the-sugarr-and-spice-bandhgora-259310/dineout",
    "pages": 4
-  },
-  {
-   "provider": "swiggy",
-   "city": "bhiwadi",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/alwar/bhiwadi/humbae-263100/dineout",
-   "pages": 124
   },
   {
    "provider": "swiggy",
@@ -18104,6 +18304,14 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bhilwara/old-bhilwara/way2coffee-159690/dineout",
    "pages": 7
+  },
+  {
+   "provider": "swiggy",
+   "city": "panvel",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/mumbai/panvel/kfc-49513/dineout",
+   "pages": 916
   },
   {
    "provider": "swiggy",
@@ -18192,14 +18400,6 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bangalore/hsr/sidhi-cafe-1188277/dineout",
    "pages": 28
-  },
-  {
-   "provider": "swiggy",
-   "city": "bahadurgarh",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/bahadurgarh/dalal-dairy-restaurants-dharampura-rest1266105",
-   "pages": 13
   },
   {
    "provider": "swiggy",
@@ -18619,7 +18819,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "babai-5283018881",
+   "city": "babai",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bangalore/hsr/babai-tiffins-407773/dineout",
@@ -18627,7 +18827,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "babai",
+   "city": "babai-5283018881",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bangalore/hsr/babai-tiffins-407773/dineout",
@@ -18750,8 +18950,8 @@
    "city": "jalgaon",
    "area": null,
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/pune/kothrud/khandeshi-jalgaon-42524/dineout",
-   "pages": 15
+   "url": "https://www.swiggy.com/restaurants/pune/warje/khandeshi-jalgaon-mh-19-89504/dineout",
+   "pages": 12
   },
   {
    "provider": "swiggy",
@@ -18799,7 +18999,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bhilai/nehru-nagar/grillify-99681/dineout",
-   "pages": 123
+   "pages": 135
   },
   {
    "provider": "swiggy",
@@ -18832,22 +19032,6 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/kurnool/kur-dhone/forza-cafe-1498579/dineout",
    "pages": 99
-  },
-  {
-   "provider": "swiggy",
-   "city": "belagavi",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/belgaum/koramangala/mehfil-1408952/dineout",
-   "pages": 105
-  },
-  {
-   "provider": "swiggy",
-   "city": "jhansi",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/jhansi/jha-sipri/nook-1463887/dineout",
-   "pages": 123
   },
   {
    "provider": "swiggy",
@@ -19411,14 +19595,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "kapurthala",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/delhi/connaught-place/kapurthala-kitchen-311420/dineout",
-   "pages": 6
-  },
-  {
-   "provider": "swiggy",
    "city": "baghpat",
    "area": null,
    "signal": "official_page",
@@ -19455,7 +19631,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/mumbai/powai/new-vijaydurg-326532/dineout",
-   "pages": 6
+   "pages": 3
   },
   {
    "provider": "swiggy",
@@ -19475,6 +19651,14 @@
   },
   {
    "provider": "swiggy",
+   "city": "dharmapuri",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/dharmapuri/nirmala-nagar/deepa-fast-food-corner-329685/dineout",
+   "pages": 3
+  },
+  {
+   "provider": "swiggy",
    "city": "dharmapuri-245703375",
    "area": null,
    "signal": "official_page",
@@ -19491,15 +19675,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "dharmapuri",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/dharmapuri/nirmala-nagar/deepa-fast-food-corner-329685/dineout",
-   "pages": 3
-  },
-  {
-   "provider": "swiggy",
-   "city": "ramnagar",
+   "city": "ramnagar-4228702768",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/etawah/ramnagar/the-orchid-680474/dineout",
@@ -19507,7 +19683,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramnagar-2272857281",
+   "city": "ramnagar-1349762817",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/etawah/ramnagar/the-orchid-680474/dineout",
@@ -19523,7 +19699,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramnagar-4228702768",
+   "city": "ramnagar-2272857281",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/etawah/ramnagar/the-orchid-680474/dineout",
@@ -19531,7 +19707,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramnagar-1349762817",
+   "city": "ramnagar",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/etawah/ramnagar/the-orchid-680474/dineout",
@@ -19635,14 +19811,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "pinjore",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/chandigarh/mohali/chawlas-2-since-1960-pinjore--891614/dineout",
-   "pages": 6
-  },
-  {
-   "provider": "swiggy",
    "city": "bhagalpur",
    "area": null,
    "signal": "official_page",
@@ -19664,14 +19832,6 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/chennai/egmore/sri-pattukkottai-sami-mess-382909/dineout",
    "pages": 3
-  },
-  {
-   "provider": "swiggy",
-   "city": "navi-mumbai",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/mumbai/nerul-navi-mumbai/upper-deck-28407/dineout",
-   "pages": 108
   },
   {
    "provider": "swiggy",
@@ -19704,14 +19864,6 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/thrissur/irinjalakuda/chicking-495907/dineout",
    "pages": 57
-  },
-  {
-   "provider": "swiggy",
-   "city": "modinagar",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/modinagar/dayapuri/s-cafe-995025/dineout",
-   "pages": 51
   },
   {
    "provider": "swiggy",
@@ -19795,6 +19947,14 @@
   },
   {
    "provider": "swiggy",
+   "city": "rajgarh",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/bangalore/indiranagar/rajgarh-941567/dineout",
+   "pages": 6
+  },
+  {
+   "provider": "swiggy",
    "city": "rajgarh-1777208753",
    "area": null,
    "signal": "official_page",
@@ -19803,7 +19963,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "rajgarh",
+   "city": "rajgarh-245771001",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bangalore/indiranagar/rajgarh-941567/dineout",
@@ -19824,22 +19984,6 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bangalore/indiranagar/rajgarh-941567/dineout",
    "pages": 6
-  },
-  {
-   "provider": "swiggy",
-   "city": "rajgarh-245771001",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bangalore/indiranagar/rajgarh-941567/dineout",
-   "pages": 6
-  },
-  {
-   "provider": "swiggy",
-   "city": "kanchrapara",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/kolkata/halisahar/kanchrapara-tandoori-junction-444849/dineout",
-   "pages": 3
   },
   {
    "provider": "swiggy",
@@ -19915,27 +20059,11 @@
   },
   {
    "provider": "swiggy",
-   "city": "habra",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/habra/joygachi/peace-cafe-1403236/dineout",
-   "pages": 18
-  },
-  {
-   "provider": "swiggy",
    "city": "tenali",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/guntur/tenali/hifry-1257525/dineout",
    "pages": 75
-  },
-  {
-   "provider": "swiggy",
-   "city": "valsad",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/valsad/valsadcity/ministry-of-eggs-482059/dineout",
-   "pages": 3
   },
   {
    "provider": "swiggy",
@@ -20035,14 +20163,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "vijayapura-245638671",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bijapur/khwaja-nagar/pizza-hut-532668/dineout",
-   "pages": 18
-  },
-  {
-   "provider": "swiggy",
    "city": "bijapur",
    "area": null,
    "signal": "official_page",
@@ -20056,6 +20176,14 @@
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bijapur/khwaja-nagar/pizza-hut-532668/dineout",
    "pages": 3
+  },
+  {
+   "provider": "swiggy",
+   "city": "vijayapura-245638671",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/bijapur/khwaja-nagar/pizza-hut-532668/dineout",
+   "pages": 18
   },
   {
    "provider": "swiggy",
@@ -20075,7 +20203,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "faridkot",
+   "city": "kot-kapura",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/faridkot/kot-kapura/barista-553614/dineout",
@@ -20083,7 +20211,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "kot-kapura",
+   "city": "faridkot",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/faridkot/kot-kapura/barista-553614/dineout",
@@ -20107,7 +20235,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "kalol",
+   "city": "kalol-245712575",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/ahmedabad/kalol/sun-n-joy-566057/dineout",
@@ -20115,7 +20243,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "kalol-245712575",
+   "city": "kalol",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/ahmedabad/kalol/sun-n-joy-566057/dineout",
@@ -20211,14 +20339,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "roorkee",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/roorkee/iit-roorkee/chicago-pizza-779901/dineout",
-   "pages": 15
-  },
-  {
-   "provider": "swiggy",
    "city": "khambhat",
    "area": null,
    "signal": "official_page",
@@ -20235,7 +20355,15 @@
   },
   {
    "provider": "swiggy",
-   "city": "banda",
+   "city": "banda-913349688",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/banda/koramangala/chicago-pizza-1090353/dineout",
+   "pages": 18
+  },
+  {
+   "provider": "swiggy",
+   "city": "banda-572228626",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/banda/koramangala/chicago-pizza-1090353/dineout",
@@ -20251,15 +20379,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "banda-913349688",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/banda/koramangala/chicago-pizza-1090353/dineout",
-   "pages": 18
-  },
-  {
-   "provider": "swiggy",
-   "city": "banda-572228626",
+   "city": "banda",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/banda/koramangala/chicago-pizza-1090353/dineout",
@@ -20299,26 +20419,10 @@
   },
   {
    "provider": "swiggy",
-   "city": "bardoli",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bardoli/ramnagar/99-pancakes-642544/dineout",
-   "pages": 3
-  },
-  {
-   "provider": "swiggy",
    "city": "madhubani",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/madhubani/madhubani-city/chicago-pizza-646312/dineout",
-   "pages": 3
-  },
-  {
-   "provider": "swiggy",
-   "city": "bavla",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bavla/bavla/angat-restaurant-bavla-649480/dineout",
    "pages": 3
   },
   {
@@ -20347,14 +20451,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "arakkonam",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/arakkonam/arakkonam/r-k-kitchen-664292/dineout",
-   "pages": 6
-  },
-  {
-   "provider": "swiggy",
    "city": "thiruvalla",
    "area": null,
    "signal": "official_page",
@@ -20371,6 +20467,14 @@
   },
   {
    "provider": "swiggy",
+   "city": "cherthala",
+   "area": null,
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/alappuzha/cherthala/cafe-coffee-day-669589/dineout",
+   "pages": 3
+  },
+  {
+   "provider": "swiggy",
    "city": "alappuzha-10978346010",
    "area": null,
    "signal": "official_page",
@@ -20380,14 +20484,6 @@
   {
    "provider": "swiggy",
    "city": "alappuzha",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/alappuzha/cherthala/cafe-coffee-day-669589/dineout",
-   "pages": 3
-  },
-  {
-   "provider": "swiggy",
-   "city": "cherthala",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/alappuzha/cherthala/cafe-coffee-day-669589/dineout",
@@ -20591,15 +20687,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/cuttack/cda/cafe-13-1456195/dineout",
-   "pages": 144
-  },
-  {
-   "provider": "swiggy",
-   "city": "rupnagar",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/ropar/dashmesh-nagar/barista-780278/dineout",
-   "pages": 3
+   "pages": 147
   },
   {
    "provider": "swiggy",
@@ -20731,7 +20819,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "islampur-7184552255",
+   "city": "islampur-245745800",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/uran-islampur/uran-islampur/kiosk-kaffee-835325/dineout",
@@ -20747,7 +20835,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "islampur-245745800",
+   "city": "islampur-7184552255",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/uran-islampur/uran-islampur/kiosk-kaffee-835325/dineout",
@@ -20779,7 +20867,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "digha-11134482562",
+   "city": "digha",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/patna/khajpura/digha-rasoi-838177/dineout",
@@ -20787,7 +20875,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "digha",
+   "city": "digha-11134482562",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/patna/khajpura/digha-rasoi-838177/dineout",
@@ -20847,7 +20935,7 @@
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/kolkata/jadavpur/new-om-sakti-853025/dineout",
-   "pages": 6
+   "pages": 3
   },
   {
    "provider": "swiggy",
@@ -20875,7 +20963,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "sonai",
+   "city": "sonai-6241309608",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/pune/kothrud/sonai-garden-hotel-890660/dineout",
@@ -20883,7 +20971,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "sonai-6241309608",
+   "city": "sonai",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/pune/kothrud/sonai-garden-hotel-890660/dineout",
@@ -20899,7 +20987,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "barwala",
+   "city": "barwala-1396322291",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/ahmedabad/vastrapur/hotel-darshan-barwala-892553/dineout",
@@ -20907,7 +20995,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "barwala-1396322291",
+   "city": "barwala",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/ahmedabad/vastrapur/hotel-darshan-barwala-892553/dineout",
@@ -21003,7 +21091,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "mandal",
+   "city": "mandal-836661720",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/kanpur/kakadeo/mandal-momos-and-fastfood-940267/dineout",
@@ -21011,7 +21099,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "mandal-836661720",
+   "city": "mandal",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/kanpur/kakadeo/mandal-momos-and-fastfood-940267/dineout",
@@ -21179,7 +21267,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "patan",
+   "city": "patan-2373835978",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/ahmedabad/vastrapur/500-patan-goga-sarkar-fry-samosa-vadapav-1024265/dineout",
@@ -21187,7 +21275,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "patan-2373835978",
+   "city": "patan",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/ahmedabad/vastrapur/500-patan-goga-sarkar-fry-samosa-vadapav-1024265/dineout",
@@ -21267,7 +21355,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramgarh-1777069797",
+   "city": "ramgarh-1940412188",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/jaipur/koramangala/ramgarh-fort-restaurant-and-bar-1072234/dineout",
@@ -21275,7 +21363,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramgarh-1940412188",
+   "city": "ramgarh-245757786",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/jaipur/koramangala/ramgarh-fort-restaurant-and-bar-1072234/dineout",
@@ -21291,7 +21379,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramgarh",
+   "city": "ramgarh-1777069797",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/jaipur/koramangala/ramgarh-fort-restaurant-and-bar-1072234/dineout",
@@ -21299,7 +21387,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "ramgarh-245757786",
+   "city": "ramgarh",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/jaipur/koramangala/ramgarh-fort-restaurant-and-bar-1072234/dineout",
@@ -21499,14 +21587,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "pilkhuwa",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/pilkhuwa/pilkhuwa/rockers-pizza-1208329/dineout",
-   "pages": 6
-  },
-  {
-   "provider": "swiggy",
    "city": "baripada",
    "area": null,
    "signal": "official_page",
@@ -21523,7 +21603,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "kashipur",
+   "city": "kashipur-1209752072",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/kashipur/kundeshwari/udupi-cafe-1165444/dineout",
@@ -21531,7 +21611,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "kashipur-1209752072",
+   "city": "kashipur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/kashipur/kundeshwari/udupi-cafe-1165444/dineout",
@@ -21643,7 +21723,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "zenhang-lamka",
+   "city": "churachandpur",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/chennai/dummy-areabudhwal-dlm/lamka-noodles-1193481/dineout",
@@ -21651,7 +21731,7 @@
   },
   {
    "provider": "swiggy",
-   "city": "churachandpur",
+   "city": "zenhang-lamka",
    "area": null,
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/chennai/dummy-areabudhwal-dlm/lamka-noodles-1193481/dineout",
@@ -22155,22 +22235,6 @@
   },
   {
    "provider": "swiggy",
-   "city": "puttur",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/mangaluru/puttur-karnataka-mangaluru/spice-multicusine-restaurant-by-saffron-1358832/dineout",
-   "pages": 3
-  },
-  {
-   "provider": "swiggy",
-   "city": "puttur-312851862",
-   "area": null,
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/mangaluru/puttur-karnataka-mangaluru/spice-multicusine-restaurant-by-saffron-1358832/dineout",
-   "pages": 3
-  },
-  {
-   "provider": "swiggy",
    "city": "muradnagar",
    "area": null,
    "signal": "official_page",
@@ -22447,15 +22511,15 @@
    "area": "ahmedabad-ambawadi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/ambawadi-restaurants",
-   "pages": 330
+   "pages": 329
   },
   {
    "provider": "swiggy",
    "city": "ahmedabad",
    "area": "ahmedabad-amraiwadi",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/city/ahmedabad/amraiwadi-restaurants/quick-bites-restaurants-dineout",
-   "pages": 4
+   "url": "https://www.swiggy.com/city/ahmedabad/amraiwadi-restaurants/casual-dining-restaurants-dineout",
+   "pages": 2
   },
   {
    "provider": "swiggy",
@@ -22471,7 +22535,7 @@
    "area": "ahmedabad-paldi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/paldi-restaurants",
-   "pages": 319
+   "pages": 307
   },
   {
    "provider": "swiggy",
@@ -22479,7 +22543,7 @@
    "area": "ahmedabad-bodakdev",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ahmedabad/bodakdev/asian-restaurants",
-   "pages": 114
+   "pages": 113
   },
   {
    "provider": "swiggy",
@@ -22559,7 +22623,7 @@
    "area": "ahmedabad-maninagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ahmedabad/maninagar/pizza-restaurants",
-   "pages": 292
+   "pages": 291
   },
   {
    "provider": "swiggy",
@@ -22575,7 +22639,7 @@
    "area": "ahmedabad-naranpura",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/naranpura-restaurants",
-   "pages": 350
+   "pages": 351
   },
   {
    "provider": "swiggy",
@@ -22583,7 +22647,7 @@
    "area": "ahmedabad-naroda",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ahmedabad/naroda/asian-restaurants",
-   "pages": 440
+   "pages": 439
   },
   {
    "provider": "swiggy",
@@ -22615,7 +22679,7 @@
    "area": "ahmedabad-ranip",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ahmedabad/ranip/pizza-restaurants",
-   "pages": 24
+   "pages": 23
   },
   {
    "provider": "swiggy",
@@ -22647,7 +22711,7 @@
    "area": "ahmedabad-thaltej",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/ahmedabad/thaltej/bbq-restaurants",
-   "pages": 81
+   "pages": 79
   },
   {
    "provider": "swiggy",
@@ -22679,7 +22743,7 @@
    "area": "ahmedabad-vastrapur",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/vastrapur-restaurants",
-   "pages": 4216
+   "pages": 4222
   },
   {
    "provider": "swiggy",
@@ -22687,7 +22751,7 @@
    "area": "ahmedabad-vejalpur",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/ahmedabad/vejalpur-restaurants",
-   "pages": 16
+   "pages": 15
   },
   {
    "provider": "swiggy",
@@ -22743,15 +22807,7 @@
    "area": "bengaluru-basavanagudi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/basavanagudi/asian-restaurants",
-   "pages": 89
-  },
-  {
-   "provider": "swiggy",
-   "city": "bengaluru",
-   "area": "bengaluru-basaveshwaranagar-2nd-stage",
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bangalore/basaveshwaranagar/kfc-614178/dineout",
-   "pages": 489
+   "pages": 86
   },
   {
    "provider": "swiggy",
@@ -22764,10 +22820,18 @@
   {
    "provider": "swiggy",
    "city": "bengaluru",
+   "area": "bengaluru-basaveshwaranagar-2nd-stage",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/bangalore/basaveshwaranagar/kfc-614178/dineout",
+   "pages": 489
+  },
+  {
+   "provider": "swiggy",
+   "city": "bengaluru",
    "area": "bengaluru-btm-layout",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/btm-layout-restaurants",
-   "pages": 121
+   "pages": 112
   },
   {
    "provider": "swiggy",
@@ -22783,7 +22847,7 @@
    "area": "bengaluru-hennur",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/hennur-restaurants",
-   "pages": 916
+   "pages": 910
   },
   {
    "provider": "swiggy",
@@ -22791,7 +22855,7 @@
    "area": "bengaluru-indiranagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/indiranagar-restaurants",
-   "pages": 11103
+   "pages": 11100
   },
   {
    "provider": "swiggy",
@@ -22807,7 +22871,7 @@
    "area": "bengaluru-kalyan-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/kalyan-nagar-restaurants",
-   "pages": 123
+   "pages": 120
   },
   {
    "provider": "swiggy",
@@ -22815,7 +22879,7 @@
    "area": "bengaluru-malleswaram",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/malleshwaram-restaurants",
-   "pages": 1022
+   "pages": 1020
   },
   {
    "provider": "swiggy",
@@ -22823,7 +22887,7 @@
    "area": "bengaluru-marathahalli",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/marathahalli-restaurants",
-   "pages": 2291
+   "pages": 2289
   },
   {
    "provider": "swiggy",
@@ -22916,18 +22980,18 @@
   {
    "provider": "swiggy",
    "city": "bengaluru",
-   "area": "bengaluru-gandhinagar",
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/city/bangalore/gandhi-nagar-restaurants",
-   "pages": 28
-  },
-  {
-   "provider": "swiggy",
-   "city": "bengaluru",
    "area": "bengaluru-gandhi-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/gandhi-nagar-restaurants",
    "pages": 25
+  },
+  {
+   "provider": "swiggy",
+   "city": "bengaluru",
+   "area": "bengaluru-gandhinagar",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/city/bangalore/gandhi-nagar-restaurants",
+   "pages": 28
   },
   {
    "provider": "swiggy",
@@ -22943,7 +23007,7 @@
    "area": "bengaluru-geddalahalli",
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/bangalore/geddalahalli/rkc-376030/dineout",
-   "pages": 384
+   "pages": 385
   },
   {
    "provider": "swiggy",
@@ -22996,6 +23060,14 @@
   {
    "provider": "swiggy",
    "city": "bengaluru",
+   "area": "bengaluru-high-grounds",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/city/bangalore/high-grounds-restaurants/wifi-feature-restaurants-dineout",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "bengaluru",
    "area": "bengaluru-hoodi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/hoodi/bar-food-restaurants",
@@ -23015,7 +23087,7 @@
    "area": "bengaluru-hsr-layout",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/hsr-layout/asian-restaurants",
-   "pages": 85
+   "pages": 80
   },
   {
    "provider": "swiggy",
@@ -23047,7 +23119,7 @@
    "area": "bengaluru-jayanagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/jayanagar/tea-restaurants",
-   "pages": 1673
+   "pages": 1674
   },
   {
    "provider": "swiggy",
@@ -23079,7 +23151,7 @@
    "area": "bengaluru-kadugodi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/kadugodi/pizza-restaurants",
-   "pages": 654
+   "pages": 655
   },
   {
    "provider": "swiggy",
@@ -23095,7 +23167,7 @@
    "area": "bengaluru-kammanahalli",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/kammanahalli-restaurants",
-   "pages": 1514
+   "pages": 1516
   },
   {
    "provider": "swiggy",
@@ -23127,7 +23199,7 @@
    "area": "bengaluru-kodihalli",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/kodihalli-restaurants",
-   "pages": 30
+   "pages": 28
   },
   {
    "provider": "swiggy",
@@ -23135,7 +23207,7 @@
    "area": "bengaluru-koramangala",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/koramangala/bbq-restaurants",
-   "pages": 7179
+   "pages": 7192
   },
   {
    "provider": "swiggy",
@@ -23150,8 +23222,8 @@
    "city": "bengaluru",
    "area": "bengaluru-kr-puram",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bangalore/kr-puram-hobli/firangi-bake-34371/dineout",
-   "pages": 24
+   "url": "https://www.swiggy.com/dineout/bangalore/kr-puram/pizza-restaurants",
+   "pages": 25
   },
   {
    "provider": "swiggy",
@@ -23207,7 +23279,7 @@
    "area": "bengaluru-mathikere",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/mathikere/chinese-restaurants",
-   "pages": 30
+   "pages": 29
   },
   {
    "provider": "swiggy",
@@ -23231,15 +23303,15 @@
    "area": "bengaluru-rajarajeshwari-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bangalore/rajarajeshwari-nagar-restaurants",
-   "pages": 1378
+   "pages": 1377
   },
   {
    "provider": "swiggy",
    "city": "bengaluru",
    "area": "bengaluru-ramamurthy-nagar",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/bangalore/ramamurthy-nagar/bhagini-47635/dineout",
-   "pages": 567
+   "url": "https://www.swiggy.com/dineout/bangalore/ramamurthy-nagar/pizza-restaurants",
+   "pages": 568
   },
   {
    "provider": "swiggy",
@@ -23375,7 +23447,7 @@
    "area": "bengaluru-yelahanka",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/bangalore/yelahanka/asian-restaurants",
-   "pages": 2006
+   "pages": 2003
   },
   {
    "provider": "swiggy",
@@ -23391,7 +23463,7 @@
    "area": "bhopal-arera-colony",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/bhopal/arera-colony-restaurants",
-   "pages": 52
+   "pages": 51
   },
   {
    "provider": "swiggy",
@@ -23543,7 +23615,7 @@
    "area": "chandigarh-sector-19",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-19-restaurants",
-   "pages": 13
+   "pages": 7
   },
   {
    "provider": "swiggy",
@@ -23575,7 +23647,7 @@
    "area": "chandigarh-sector-26",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-26-restaurants",
-   "pages": 62
+   "pages": 63
   },
   {
    "provider": "swiggy",
@@ -23596,6 +23668,14 @@
   {
    "provider": "swiggy",
    "city": "chandigarh",
+   "area": "chandigarh-sector-3",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/city/chandigarh/sector-3-restaurants/air-conditioned-restaurants-dineout",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "chandigarh",
    "area": "chandigarh-sector-30",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-30-restaurants",
@@ -23607,7 +23687,7 @@
    "area": "chandigarh-sector-32",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-32-restaurants",
-   "pages": 14
+   "pages": 8
   },
   {
    "provider": "swiggy",
@@ -23615,7 +23695,7 @@
    "area": "chandigarh-sector-34",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-34-restaurants",
-   "pages": 25
+   "pages": 22
   },
   {
    "provider": "swiggy",
@@ -23623,7 +23703,7 @@
    "area": "chandigarh-sector-35",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-35-restaurants",
-   "pages": 65
+   "pages": 62
   },
   {
    "provider": "swiggy",
@@ -23647,7 +23727,7 @@
    "area": "chandigarh-sector-38",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-38-restaurants",
-   "pages": 13
+   "pages": 10
   },
   {
    "provider": "swiggy",
@@ -23751,7 +23831,7 @@
    "area": "chandigarh-sector-8",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/chandigarh/sector-8-restaurants",
-   "pages": 56
+   "pages": 41
   },
   {
    "provider": "swiggy",
@@ -23799,7 +23879,7 @@
    "area": "coimbatore-kalapatti",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/coimbatore/kalapatti/asian-restaurants",
-   "pages": 20
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -23815,7 +23895,7 @@
    "area": "coimbatore-siddhapudur",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/coimbatore/new-siddhapudur-restaurants",
-   "pages": 14
+   "pages": 15
   },
   {
    "provider": "swiggy",
@@ -23951,7 +24031,7 @@
    "area": "delhi-ashok-vihar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/ashok-vihar-phase-1-restaurants",
-   "pages": 533
+   "pages": 534
   },
   {
    "provider": "swiggy",
@@ -23966,8 +24046,8 @@
    "city": "delhi",
    "area": "delhi-chandni-chowk",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/delhi/vikaspuri/chandni-chowk-1019401/dineout",
-   "pages": 37
+   "url": "https://www.swiggy.com/dineout/delhi/chandni-chowk/pizza-restaurants",
+   "pages": 39
   },
   {
    "provider": "swiggy",
@@ -24023,7 +24103,7 @@
    "area": "delhi-kamla-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/kamla-nagar-restaurants",
-   "pages": 81
+   "pages": 83
   },
   {
    "provider": "swiggy",
@@ -24038,8 +24118,8 @@
    "city": "delhi",
    "area": "delhi-karol-bagh",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/delhi/karol-bagh/karims-11536/dineout",
-   "pages": 1036
+   "url": "https://www.swiggy.com/dineout/delhi/karol-bagh/pizza-restaurants",
+   "pages": 1038
   },
   {
    "provider": "swiggy",
@@ -24079,7 +24159,7 @@
    "area": "delhi-old-delhi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/old-delhi-restaurants",
-   "pages": 328
+   "pages": 325
   },
   {
    "provider": "swiggy",
@@ -24087,7 +24167,7 @@
    "area": "delhi-paharganj",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/paharganj-restaurants",
-   "pages": 42
+   "pages": 44
   },
   {
    "provider": "swiggy",
@@ -24110,8 +24190,8 @@
    "city": "delhi",
    "area": "delhi-punjabi-bagh",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/delhi/punjabi-bagh/giani-5198/dineout",
-   "pages": 76
+   "url": "https://www.swiggy.com/dineout/delhi/punjabi-bagh/pizza-restaurants",
+   "pages": 77
   },
   {
    "provider": "swiggy",
@@ -24119,7 +24199,7 @@
    "area": "delhi-rohini",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/rohini-restaurants",
-   "pages": 1325
+   "pages": 1322
   },
   {
    "provider": "swiggy",
@@ -24151,7 +24231,7 @@
    "area": "gurugram-sector-56",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-56-restaurants",
-   "pages": 65
+   "pages": 66
   },
   {
    "provider": "swiggy",
@@ -24183,7 +24263,7 @@
    "area": "delhi-vijay-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/vijay-nagar-restaurants",
-   "pages": 70
+   "pages": 69
   },
   {
    "provider": "swiggy",
@@ -24191,7 +24271,7 @@
    "area": "delhi-wazirabad",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/delhi/wazirabad-restaurants",
-   "pages": 15
+   "pages": 16
   },
   {
    "provider": "swiggy",
@@ -24271,7 +24351,7 @@
    "area": "gurugram-sector-104",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-104-restaurants",
-   "pages": 5
+   "pages": 4
   },
   {
    "provider": "swiggy",
@@ -24287,7 +24367,7 @@
    "area": "gurugram-sector-109",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-109-restaurants",
-   "pages": 20
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -24327,7 +24407,7 @@
    "area": "gurugram-sector-14",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-14-restaurants",
-   "pages": 474
+   "pages": 475
   },
   {
    "provider": "swiggy",
@@ -24375,7 +24455,7 @@
    "area": "gurugram-sector-23",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-23-restaurants",
-   "pages": 46
+   "pages": 45
   },
   {
    "provider": "swiggy",
@@ -24399,7 +24479,7 @@
    "area": "gurugram-sector-30",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-30-restaurants",
-   "pages": 18
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -24407,7 +24487,7 @@
    "area": "gurugram-sector-31",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-31-restaurants",
-   "pages": 50
+   "pages": 48
   },
   {
    "provider": "swiggy",
@@ -24455,7 +24535,7 @@
    "area": "gurugram-sector-4",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-4-restaurants",
-   "pages": 14
+   "pages": 15
   },
   {
    "provider": "swiggy",
@@ -24479,7 +24559,7 @@
    "area": "gurugram-sector-44",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-44-restaurants",
-   "pages": 16
+   "pages": 13
   },
   {
    "provider": "swiggy",
@@ -24503,7 +24583,7 @@
    "area": "gurugram-sector-47",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-47-restaurants",
-   "pages": 32
+   "pages": 31
   },
   {
    "provider": "swiggy",
@@ -24519,7 +24599,7 @@
    "area": "gurugram-sector-49",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-49-restaurants",
-   "pages": 48
+   "pages": 49
   },
   {
    "provider": "swiggy",
@@ -24559,7 +24639,7 @@
    "area": "gurugram-sector-53",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-53-restaurants",
-   "pages": 30
+   "pages": 31
   },
   {
    "provider": "swiggy",
@@ -24599,7 +24679,7 @@
    "area": "gurugram-sector-59",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-59-restaurants",
-   "pages": 28
+   "pages": 29
   },
   {
    "provider": "swiggy",
@@ -24679,7 +24759,7 @@
    "area": "gurugram-sector-68",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/gurgaon/sector-68-restaurants",
-   "pages": 33
+   "pages": 32
   },
   {
    "provider": "swiggy",
@@ -24791,7 +24871,7 @@
    "area": "guwahati-paltan-bazaar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/guwahati/paltan-bazaar-restaurants",
-   "pages": 10
+   "pages": 9
   },
   {
    "provider": "swiggy",
@@ -24919,7 +24999,7 @@
    "area": "hyderabad-gandipet",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/hyderabad/gandipet/asian-restaurants",
-   "pages": 54
+   "pages": 53
   },
   {
    "provider": "swiggy",
@@ -24951,7 +25031,7 @@
    "area": "hyderabad-lakdi-ka-pul",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/lakdi-ka-pul-restaurants",
-   "pages": 31
+   "pages": 32
   },
   {
    "provider": "swiggy",
@@ -24983,7 +25063,7 @@
    "area": "hyderabad-manikonda",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/hyderabad/manikonda/pizza-restaurants",
-   "pages": 1288
+   "pages": 1285
   },
   {
    "provider": "swiggy",
@@ -24991,7 +25071,7 @@
    "area": "hyderabad-masab-tank",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/masab-tank-restaurants",
-   "pages": 262
+   "pages": 261
   },
   {
    "provider": "swiggy",
@@ -25007,7 +25087,7 @@
    "area": "hyderabad-nampally",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/nampally-restaurants",
-   "pages": 190
+   "pages": 189
   },
   {
    "provider": "swiggy",
@@ -25063,7 +25143,7 @@
    "area": "hyderabad-santosh-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/santosh-nagar-restaurants",
-   "pages": 7
+   "pages": 8
   },
   {
    "provider": "swiggy",
@@ -25084,7 +25164,7 @@
   {
    "provider": "swiggy",
    "city": "hyderabad",
-   "area": "hyderabad-laxmi-nagar-colony",
+   "area": "hyderabad-laxmi-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/sri-laxmi-nagar-colony-restaurants",
    "pages": 2
@@ -25092,7 +25172,7 @@
   {
    "provider": "swiggy",
    "city": "hyderabad",
-   "area": "hyderabad-laxmi-nagar",
+   "area": "hyderabad-laxmi-nagar-colony",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/hyderabad/sri-laxmi-nagar-colony-restaurants",
    "pages": 2
@@ -25127,7 +25207,7 @@
    "area": "hyderabad-vanasthalipuram",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/hyderabad/vanasthalipuram/biryani-restaurants",
-   "pages": 1425
+   "pages": 1430
   },
   {
    "provider": "swiggy",
@@ -25151,7 +25231,7 @@
    "area": "jaipur-ambabari",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jaipur/ambabari-restaurants",
-   "pages": 9
+   "pages": 8
   },
   {
    "provider": "swiggy",
@@ -25175,7 +25255,7 @@
    "area": "jaipur-bapu-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jaipur/bapu-nagar-restaurants",
-   "pages": 11
+   "pages": 10
   },
   {
    "provider": "swiggy",
@@ -25263,7 +25343,7 @@
    "area": "jaipur-pratap-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/jaipur/pratap-nagar-restaurants",
-   "pages": 417
+   "pages": 418
   },
   {
    "provider": "swiggy",
@@ -25407,7 +25487,7 @@
    "area": "kochi-thoppumpady",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kochi/thoppumpady/kerala-restaurants",
-   "pages": 10
+   "pages": 11
   },
   {
    "provider": "swiggy",
@@ -25423,7 +25503,7 @@
    "area": "kolkata-baghajatin",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kolkata/baghajatin/chinese-restaurants",
-   "pages": 17
+   "pages": 14
   },
   {
    "provider": "swiggy",
@@ -25486,8 +25566,8 @@
    "city": "kolkata",
    "area": "kolkata-dharmatala",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/city/kolkata/dharmatala-restaurants/rooftop-restaurants-dineout",
-   "pages": 12
+   "url": "https://www.swiggy.com/city/kolkata/dharmatala-restaurants/chinese-cuisine-restaurants",
+   "pages": 13
   },
   {
    "provider": "swiggy",
@@ -25503,7 +25583,7 @@
    "area": "kolkata-garia",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kolkata/garia/thai-restaurants",
-   "pages": 391
+   "pages": 394
   },
   {
    "provider": "swiggy",
@@ -25535,7 +25615,7 @@
    "area": "kolkata-ho-chi-minh-sarani",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/kolkata/ho-chi-minh-sarani-restaurants",
-   "pages": 36
+   "pages": 32
   },
   {
    "provider": "swiggy",
@@ -25719,7 +25799,7 @@
    "area": "lucknow-vibhuti-khand",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/lucknow/vibhuti-khand-restaurants",
-   "pages": 37
+   "pages": 38
   },
   {
    "provider": "swiggy",
@@ -25759,7 +25839,7 @@
    "area": "mumbai-andheri-east",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/marol-andheri-east-restaurants",
-   "pages": 1816
+   "pages": 1810
   },
   {
    "provider": "swiggy",
@@ -25767,7 +25847,7 @@
    "area": "mumbai-andheri-west",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/andheri-west-restaurants",
-   "pages": 16546
+   "pages": 16530
   },
   {
    "provider": "swiggy",
@@ -25783,7 +25863,7 @@
    "area": "mumbai-azad-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/mumbai/azad-nagar/pizza-restaurants",
-   "pages": 16
+   "pages": 17
   },
   {
    "provider": "swiggy",
@@ -25791,7 +25871,7 @@
    "area": "mumbai-bandra-east",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/bandra-east-restaurants",
-   "pages": 551
+   "pages": 548
   },
   {
    "provider": "swiggy",
@@ -25823,7 +25903,7 @@
    "area": "mumbai-lower-parel",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/lower-parel-restaurants",
-   "pages": 281
+   "pages": 282
   },
   {
    "provider": "swiggy",
@@ -25831,7 +25911,7 @@
    "area": "mumbai-parel",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/lower-parel-restaurants",
-   "pages": 1783
+   "pages": 1784
   },
   {
    "provider": "swiggy",
@@ -25839,7 +25919,7 @@
    "area": "mumbai-powai",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/powai-restaurants",
-   "pages": 6785
+   "pages": 6782
   },
   {
    "provider": "swiggy",
@@ -25847,7 +25927,7 @@
    "area": "mumbai-chakala",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/chakala-restaurants",
-   "pages": 1015
+   "pages": 1014
   },
   {
    "provider": "swiggy",
@@ -25863,7 +25943,7 @@
    "area": "mumbai-chembur",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/mumbai/chembur/thai-restaurants",
-   "pages": 1663
+   "pages": 1660
   },
   {
    "provider": "swiggy",
@@ -25974,8 +26054,8 @@
    "city": "mumbai",
    "area": "mumbai-kurla-west",
    "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/mumbai/kurla-west/wow-momo-41471/dineout",
-   "pages": 23
+   "url": "https://www.swiggy.com/restaurants/mumbai/kurla-west/mughal-darbar-6329/dineout",
+   "pages": 20
   },
   {
    "provider": "swiggy",
@@ -25991,7 +26071,7 @@
    "area": "mumbai-matunga-east",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/matunga-east-restaurants/veg",
-   "pages": 22
+   "pages": 19
   },
   {
    "provider": "swiggy",
@@ -26007,7 +26087,7 @@
    "area": "mumbai-matunga-west",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/matunga-west-restaurants",
-   "pages": 5
+   "pages": 6
   },
   {
    "provider": "swiggy",
@@ -26079,7 +26159,7 @@
    "area": "thane-hiranandani-estate",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/mumbai/thane-hiranandani-estate/pizza-restaurants",
-   "pages": 559
+   "pages": 560
   },
   {
    "provider": "swiggy",
@@ -26111,7 +26191,7 @@
    "area": "mumbai-vile-parle-west",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/mumbai/vile-parle-west-restaurants",
-   "pages": 34
+   "pages": 31
   },
   {
    "provider": "swiggy",
@@ -26191,7 +26271,7 @@
    "area": "nagpur-gayatri-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nagpur/gayatri-nagar-restaurants",
-   "pages": 8
+   "pages": 7
   },
   {
    "provider": "swiggy",
@@ -26199,7 +26279,7 @@
    "area": "nagpur-nandanvan",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nagpur/nandanvan-restaurants",
-   "pages": 290
+   "pages": 293
   },
   {
    "provider": "swiggy",
@@ -26215,7 +26295,7 @@
    "area": "nagpur-ravi-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/nagpur/ravi-nagar-restaurants/best-bars-restaurants-dineout",
-   "pages": 8
+   "pages": 7
   },
   {
    "provider": "swiggy",
@@ -26327,7 +26407,7 @@
    "area": "noida-badarpur",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/noida-1/badarpur/chinese-restaurants",
-   "pages": 15
+   "pages": 16
   },
   {
    "provider": "swiggy",
@@ -26335,7 +26415,7 @@
    "area": "noida-kaushambi",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida-1/kaushambi-restaurants",
-   "pages": 95
+   "pages": 96
   },
   {
    "provider": "swiggy",
@@ -26343,7 +26423,7 @@
    "area": "noida-mayur-vihar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida-1/mayur-vihar-phase-1-restaurants",
-   "pages": 53
+   "pages": 54
   },
   {
    "provider": "swiggy",
@@ -26351,7 +26431,7 @@
    "area": "noida-new-ashok-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida-1/new-ashok-nagar-restaurants/veg",
-   "pages": 9
+   "pages": 10
   },
   {
    "provider": "swiggy",
@@ -26359,7 +26439,7 @@
    "area": "noida-sector-18",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida/sector-18-restaurants",
-   "pages": 1155
+   "pages": 1153
   },
   {
    "provider": "swiggy",
@@ -26367,7 +26447,7 @@
    "area": "noida-sector-62",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/noida/sector-62-restaurants",
-   "pages": 116
+   "pages": 114
   },
   {
    "provider": "swiggy",
@@ -26503,7 +26583,7 @@
    "area": "vadodara-bhayli",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/vadodara/bhayli-restaurants",
-   "pages": 53
+   "pages": 52
   },
   {
    "provider": "swiggy",
@@ -26519,7 +26599,7 @@
    "area": "vadodara-gotri",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/vadodara/gotri/pizza-restaurants",
-   "pages": 373
+   "pages": 376
   },
   {
    "provider": "swiggy",
@@ -26663,7 +26743,7 @@
    "area": "visakhapatnam-madhavadhara",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/vizag/madhavadhara-restaurants",
-   "pages": 35
+   "pages": 34
   },
   {
    "provider": "swiggy",
@@ -26751,7 +26831,7 @@
    "area": "visakhapatnam-vishalakshi-nagar",
    "signal": "official_page",
    "url": "https://www.swiggy.com/city/vizag/vishalakshi-nagar-restaurants",
-   "pages": 12
+   "pages": 9
   },
   {
    "provider": "swiggy",
@@ -26775,6 +26855,22 @@
    "area": "kolkata-tangra-north",
    "signal": "official_page",
    "url": "https://www.swiggy.com/dineout/kolkata/tangra/north-indian-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "pimpri-chinchwad",
+   "area": "pimpri-chinchwad-chinchwad",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/pimpri-chinchwad/pizza-restaurants",
+   "pages": 1
+  },
+  {
+   "provider": "swiggy",
+   "city": "pimpri-chinchwad",
+   "area": "pimpri-chinchwad-pimpri",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/dineout/pimpri-chinchwad/pizza-restaurants",
    "pages": 1
   },
   {
@@ -27204,18 +27300,18 @@
   {
    "provider": "swiggy",
    "city": "thiruvananthapuram",
-   "area": "thiruvananthapuram-vazhuthacaud",
-   "signal": "official_page",
-   "url": "https://www.swiggy.com/restaurants/thiruvananthapuram/vazhuthacaud/de-paris-161417/dineout",
-   "pages": 30
-  },
-  {
-   "provider": "swiggy",
-   "city": "thiruvananthapuram",
    "area": "thiruvananthapuram-manacaud",
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/thiruvananthapuram/vazhuthacaud/garam-masala-manacaud-110754/dineout",
    "pages": 3
+  },
+  {
+   "provider": "swiggy",
+   "city": "thiruvananthapuram",
+   "area": "thiruvananthapuram-vazhuthacaud",
+   "signal": "official_page",
+   "url": "https://www.swiggy.com/restaurants/thiruvananthapuram/vazhuthacaud/de-paris-161417/dineout",
+   "pages": 30
   },
   {
    "provider": "swiggy",
@@ -28679,7 +28775,7 @@
    "area": "chandigarh-sector-23",
    "signal": "official_page",
    "url": "https://www.swiggy.com/restaurants/chandigarh/sector-23/eating-house-23-41278/dineout",
-   "pages": 6
+   "pages": 3
   }
  ]
 }
