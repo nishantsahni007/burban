@@ -1,11 +1,11 @@
 {
  "collector": "places",
- "ran_at": "2026-12-14T16:57:58Z",
+ "ran_at": "2026-12-21T08:27:34Z",
  "ok": true,
- "items": 568,
- "prev_items": 435,
+ "items": 486,
+ "prev_items": 568,
  "errors": [
-  "stores tile 18,80 failed",
+  "stores tile 14,80 failed",
   "stores tile 22,68 failed",
   "stores tile 22,72 failed",
   "stores tile 22,76 failed",

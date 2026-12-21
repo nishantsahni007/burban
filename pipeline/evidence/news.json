@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T07:02:59Z",
+ "collected_at": "2026-12-21T07:49:50Z",
  "items": [
   {
    "provider": "blinkit",
@@ -73,7 +73,7 @@
   },
   {
    "provider": "blinkit",
-   "city": "delhi",
+   "city": "bengaluru",
    "area": null,
    "signal": "news_live",
    "title": "'GTA 6 is now live on Blinkit': CEO Albinder Dhindsa announces quick delivery in Delhi, Bengaluru and 9 other cities ahead of November 19 launch | Trending - Hindustan Times",
@@ -83,7 +83,7 @@
   },
   {
    "provider": "blinkit",
-   "city": "bengaluru",
+   "city": "delhi",
    "area": null,
    "signal": "news_live",
    "title": "'GTA 6 is now live on Blinkit': CEO Albinder Dhindsa announces quick delivery in Delhi, Bengaluru and 9 other cities ahead of November 19 launch | Trending - Hindustan Times",
@@ -173,6 +173,16 @@
   },
   {
    "provider": "instamart",
+   "city": "mumbai",
+   "area": null,
+   "signal": "news_live",
+   "title": "Instamart launches viral 'Aamnivorous' kits in Mumbai - Adgully",
+   "source": "Adgully",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjZhYVloOHdOb1B2NkpLTUpHTlhtVGptNG5BNHVtLTlRWjhlYzNvUUQwMUg4TmhWclBDQ1Z4b1NZOVZUbUJwX2w5TFdaOS1MTkdNeW9LblQ5aFhZbXp6anNnYWpqcThPSUVrYWJLeWI0OU94ZnJ3ZTFiR3hSaThRLTlhdmJQdXVFb2tCZ25vZw?oc=5",
+   "date": "2026-07-08"
+  },
+  {
+   "provider": "instamart",
    "city": "bengaluru",
    "area": null,
    "signal": "news_live",
@@ -192,8 +202,18 @@
    "date": "2026-06-22"
   },
   {
+   "provider": "bbnow",
+   "city": "kolkata",
+   "area": null,
+   "signal": "news_live",
+   "title": "bigbasket launches bbinstant smart stores in Kolkata - MediaBrief",
+   "source": "MediaBrief",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41UGhDOGFzZ3dNNG5CRVRnb1dEZlM0RjJNdGhUZENEWF9LalRpUktfNGxhZktXVTNaS18tVE94eDFSamFUR3pGTThUeGFJM3d4a0ZNOEdBczVkT1hnQTUwejltc0R5dVpBcm1VVG5KcWg?oc=5",
+   "date": "2026-06-22"
+  },
+  {
    "provider": "amznow",
-   "city": "amritsar",
+   "city": "jaipur",
    "area": null,
    "signal": "news_live",
    "title": "Amazon launches fast delivery service Amazon Now in Amritsar, Jaipur - ET Retail",
@@ -203,7 +223,7 @@
   },
   {
    "provider": "amznow",
-   "city": "jaipur",
+   "city": "amritsar",
    "area": null,
    "signal": "news_live",
    "title": "Amazon launches fast delivery service Amazon Now in Amritsar, Jaipur - ET Retail",
@@ -243,16 +263,6 @@
   },
   {
    "provider": "amznow",
-   "city": "amritsar",
-   "area": null,
-   "signal": "news_live",
-   "title": "Amazon Now expands to over 120 cities including Amritsar, Kochi and Bhubaneswar - About Amazon India",
-   "source": "About Amazon India",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEI2YVd2eWdfNTVJSjVaUVVRVGJYUUFxTWtWUEt5WVBXbktsd282UjRPYllhMGRsem5KWlVqN1NxWmc4ekNqbEJadm5palE4U0RlSkdzYklXSjV1WXpxS18yanlaVUZyRl9KUlpzLTBTU2J3TDJ2cllBT3VDY3dCZw?oc=5",
-   "date": "2026-10-01"
-  },
-  {
-   "provider": "amznow",
    "city": "bhubaneshwar",
    "area": null,
    "signal": "news_live",
@@ -264,6 +274,16 @@
   {
    "provider": "amznow",
    "city": "kochi",
+   "area": null,
+   "signal": "news_live",
+   "title": "Amazon Now expands to over 120 cities including Amritsar, Kochi and Bhubaneswar - About Amazon India",
+   "source": "About Amazon India",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEI2YVd2eWdfNTVJSjVaUVVRVGJYUUFxTWtWUEt5WVBXbktsd282UjRPYllhMGRsem5KWlVqN1NxWmc4ekNqbEJadm5palE4U0RlSkdzYklXSjV1WXpxS18yanlaVUZyRl9KUlpzLTBTU2J3TDJ2cllBT3VDY3dCZw?oc=5",
+   "date": "2026-10-01"
+  },
+  {
+   "provider": "amznow",
+   "city": "amritsar",
    "area": null,
    "signal": "news_live",
    "title": "Amazon Now expands to over 120 cities including Amritsar, Kochi and Bhubaneswar - About Amazon India",
@@ -323,7 +343,7 @@
   },
   {
    "provider": "zomato",
-   "city": "mumbai",
+   "city": "kolkata",
    "area": null,
    "signal": "news_live",
    "title": "Zomato Rolls Out Limitless Delivery in Delhi NCR, Mumbai, Kolkata, More Indian Cities - Gadgets 360",
@@ -333,7 +353,7 @@
   },
   {
    "provider": "zomato",
-   "city": "kolkata",
+   "city": "mumbai",
    "area": null,
    "signal": "news_live",
    "title": "Zomato Rolls Out Limitless Delivery in Delhi NCR, Mumbai, Kolkata, More Indian Cities - Gadgets 360",
@@ -350,16 +370,6 @@
    "source": "Moneycontrol.com",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWhpOHF4eGIyck5GSVdONEUyb3FBeUhuSVRGemJENWVZcHVPWVlaR2FoaTdLMU5iejlzbjRIQTVfUTdTbVhNRmd0azBySmFVcEExaU9RTDZPTGYzdEk2WHZwR2VJVUF4bk1QT3Fkc1VPNVVwYXNvZkgtejBWYlVTM3ZjcF9DWFBvbTdnR3F1TUtjdG84T1p4S2xRWXRPT1p0cmVKcktXRW1hVWxZUzV6S3VpdmwtU3RRcGc5SGo1bXg2WHRGeE5wR3BULXBUb05YTVhpeW1kWU1Td9IB3wFBVV95cUxQUjJoR3NycGtzYW1tVXNxelhqMmVOTHFCdFBxald1U0F0bFFFSUs5UlV6WEpLbFozdlczcjAxWm1Ic1gwQjA1M2g4YzYyTGZQTnVnN0VEcUdZd0RQazlaUWlFR09ydUQtcW1adXh0b2tSUzVnVWV5V0hRS2NNVWhIcnB4VmRoLWF6ZzJYZGU5QVNrdGpGWHNKQnQyaXRTYTJEYTB6M3JaRlJQMGtmZ211VDRZNkN3UEtEbWJGeVFQbWwtd2d5MVVmRExBY2E4UmVCc216MWp6Q25VSEJiVGM0?oc=5",
    "date": "2026-12-16"
-  },
-  {
-   "provider": "rapido",
-   "city": "hyderabad",
-   "area": null,
-   "signal": "news_soon",
-   "title": "Rapido launches Ownly in Hyderabad, plans to scale food delivery service to all metros in Oct-Dec - ThePrint",
-   "source": "ThePrint",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHhsWXpyYUF1RWhhRjJjV05RYndnN2pMWHB6Q1R0MnRrcHQwVlhfXy04YXBLUDhMTzZPTmY0R05halVRNjlTRmw1X0pURWFRVDlnU3pEeHk2MEVnMG9lMER0dDJKM2pDelp5Rk1Ca1lrc2h2VEhmZnhWMGFTX050cDVsdFhjNEdJQ1dlNjhLaFhvcUo2cnlOaTN0TkhLd3JhWkMyWkpCczMwbFd0UXJGWjZxN21BQXczZWpRQlM2OHdOMk9GNFF5MGZFQjVyUdIB0wFBVV95cUxPRGdkaTJWWENKazFfdmFRSmJLSGNTVFRXVUFrTlBOUjR1ZHVmaHQzeGlvLVpMbExwNTNXSWRfWnhjZVl5S2F0anM5bVlvd3RGdTBncmR3UG5fSHFIOHROdERmM0VzVUZRUGctTkQtMnpsdkZJQjQtQzhzQkxiSnYtOVh2eGRkY2pDS3ZJX1c0STBVTUR2ZElxWlhkNnl2VUlEYWF2c242LUxDbnZCUi1nWEN0Nlpwc1doaTFwRjdHamZJc2gzT1JmZlFETzMzUGlhMVhZ?oc=5",
-   "date": "2026-09-25"
   },
   {
    "provider": "rapido",
@@ -386,10 +396,20 @@
    "city": "hyderabad",
    "area": null,
    "signal": "news_soon",
-   "title": "Rapido launches Ownly in Hyderabad, plans to scale food delivery service to all metros in Oct-Dec - ETHospitalityWorld",
-   "source": "ETHospitalityWorld",
+   "title": "Rapido launches Ownly in Hyderabad, plans to scale food delivery service to all metros in Oct-Dec - ThePrint",
+   "source": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHhsWXpyYUF1RWhhRjJjV05RYndnN2pMWHB6Q1R0MnRrcHQwVlhfXy04YXBLUDhMTzZPTmY0R05halVRNjlTRmw1X0pURWFRVDlnU3pEeHk2MEVnMG9lMER0dDJKM2pDelp5Rk1Ca1lrc2h2VEhmZnhWMGFTX050cDVsdFhjNEdJQ1dlNjhLaFhvcUo2cnlOaTN0TkhLd3JhWkMyWkpCczMwbFd0UXJGWjZxN21BQXczZWpRQlM2OHdOMk9GNFF5MGZFQjVyUdIB0wFBVV95cUxPRGdkaTJWWENKazFfdmFRSmJLSGNTVFRXVUFrTlBOUjR1ZHVmaHQzeGlvLVpMbExwNTNXSWRfWnhjZVl5S2F0anM5bVlvd3RGdTBncmR3UG5fSHFIOHROdERmM0VzVUZRUGctTkQtMnpsdkZJQjQtQzhzQkxiSnYtOVh2eGRkY2pDS3ZJX1c0STBVTUR2ZElxWlhkNnl2VUlEYWF2c242LUxDbnZCUi1nWEN0Nlpwc1doaTFwRjdHamZJc2gzT1JmZlFETzMzUGlhMVhZ?oc=5",
+   "date": "2026-09-25"
+  },
+  {
+   "provider": "rapido",
+   "city": "hyderabad",
+   "area": null,
+   "signal": "news_soon",
+   "title": "Rapido launches Ownly in Hyderabad, plans to scale food delivery service to all metros in Oct-Dec - ET HospitalityWorld",
+   "source": "ET HospitalityWorld",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUG5ST2VXd3YwaF9vRkptNXcwN0NTSkk0eGF2QXFvT3Y3ekRwbnJYOXNvdVhsREVXUWVUMGJuSHhHUm5pRDRJTEJxYVpZYnpGMjluMmJmV2RsZEVaMGNKVFBJbmNmU0pGdXNyNW9PU0NrSmNBWndrUEE2a2kzMzlwamsxWnVxQ3lrMHhfVkRPNkRGU1J1UHMtZDJHMWlRZEYtMEJRT2dTTG0tNnRtMjlGVi1lbEpRcU5XaUhIVGYyS29FUngtSHhQVkwxTGhneFFWdU41ck9WdF9lb2hPNmFrRFR4MU0yWFlGZEFOd2FfS3pWU3JXOEJKYmpZdDhvMS1kTlM3NnR4b1dzeHhJNEJr0gGUAkFVX3lxTE5td0stZWo3bUdKTDY1TlE0cFV0a084NC1ocVk5Y1BwSnliUHRpNFBrX1hFOFZDbWlEMkh5MktGejN5Snd5dEJJNS1YdUJrOWVlaUc0N2xTXy1JcnAtc0V4MmE5Vi1kdzN2YnR6MFZqM2pwbWpHMjhFLWdXTHdPMGxKRUpkYV9kWktEc0RhZFhnaHNMVzRLZEh5aVlGbUZmamhaZmlqV1p3WGNXR0p4U1V4VlBiNjhXOVcyaDZXWThwTERjVXRLTUN1QU00UGJ1b2NZOHZJUFk3S18zc2tVbGhTQjBfODNVM09BaUMzVlZJRW1aanRhQWE2elBRRk1XcEtySU00bHhnWHhBbG9lNGxnSGhWVw?oc=5",
-   "date": "2026-09-26"
+   "date": "2026-09-27"
   },
   {
    "provider": "rapido",
@@ -399,6 +419,16 @@
    "title": "Rapido launches Ownly in Hyderabad, plans to scale food delivery service to all metros in Oct-Dec - ET Retail",
    "source": "ET Retail",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTElVNmlLeEJuZFJTbUdyeDFHU1VSVE9KVDBnT2dIaEpYbWJLSE5VcWFBeGxndU9qNC0zcnZtSW9hcm9saTg2WUdGZmZHZ0ZqU3dRTHNhT1RCNENnTklCN1JFNGRzZW5Vem5Rc0NyLTNsZ3liTmJ4dnFlRFlQZTVINDFQNGFOZkVQdU1QUXVGN1J2UVh3dTlJSVhyRi14ZmN1MTV0bGFIRk5PUnd4UE9SSDVUMmxWSThaZ2Q3Y3FmS0dyWnl1VTF2eDhfOHNRYmRtY2VTRzJ2cmM1U3hYdVFuM1dpNkF5NVkyX0l0VjNVVzlUM0VCdFpHUEwzaFc4WXBfSEg4YnhjVdIBjAJBVV95cUxOSUJJY3dQRU9WNC14bWFSNG9jZS1KMVRUQ2M2a3JKRHVrWURVWE5kZnFHcEUzOHJ2TklsN2xGRHVFWFJoSVFHYVRBbVR1M2RMbGpqWl96bGt2NGFxRmFCYWx4NTZiYmM3R3ZYZWx0N1FDdk55WF84NXZSUUZKRmJJVlRHOFZjbGx0M2hERHlLNm5fU3BubHRsSDZhNmgwT2wwU0MzdHdWbG8zeHlpTjhxaWw3WkhTN2JZLS1nSnc3Mnppd2xjZURVYnZDX3FPMHl0TDI3U2ZnenRGdmlmSXExMmVrQnBlMGZaSTlEUXlyaDRQRnFwMl9mTC1SUTdxcl9CdjFpeUpyYXpTTF9O?oc=5",
+   "date": "2026-09-26"
+  },
+  {
+   "provider": "rapido",
+   "city": "hyderabad",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido launches Ownly food delivery app in Hyderabad, plans expansion to all metros - Storyboard18",
+   "source": "Storyboard18",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVkk1dkhTTkhWX3JaXzBMOGNMUWtUOGQ1ZGZ0cXBJc3RGZVctZ0ZRcGNZQVZpZGxHN3g0Q3BUTXZ3VklScEdVQTYxR2pKVFV5OUU0OGwxbmhyWmJoZlJSQWpxdFVuT2VSSG0xazJfcTRoSm9mNXNMZE1IUTVRQnpUNlFzZmFGMG13MG55OFJKRGdkWGl0SzBJWWRqXzNBeG52ZVBmN1JXR3RjaDFJV1VlTTNaWUtYMXZBN1d5M0xJU05xdkNhR2E3RU1nVkJGX21keTduQdIB2gFBVV95cUxQQnE3Z3d2M0kxdGR0VGVzUHBoRW5ScVlTcHltTlJJZUNrVFd1LWtZa01RdU16SUxZbC1LbkFYZnFrdVhzaTBnNmVLU280UzBXSmZ5d21mNTZtNlpVYjNlSHdiNjZibGZXNWpyX3VsUFhFMUR1c3JBUVVGOVRyRGdEWjdRajlXQjMyUkl0ZHRhMkJfdTJqRHlqMGdjZDVjTFBRM0lFZDZ4c0lPelEtdlBzZEQ2VlZoVVlMMnNDWnVxbXpNLUFkWkFZTXg0S3Z0aFlaRjJsT2RKbEctQQ?oc=5",
    "date": "2026-09-26"
   },
   {
@@ -416,20 +446,20 @@
    "city": "hyderabad",
    "area": null,
    "signal": "news_live",
-   "title": "Rapido launches Ownly food delivery app in Hyderabad, plans expansion to all metros - Storyboard18",
-   "source": "Storyboard18",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVkk1dkhTTkhWX3JaXzBMOGNMUWtUOGQ1ZGZ0cXBJc3RGZVctZ0ZRcGNZQVZpZGxHN3g0Q3BUTXZ3VklScEdVQTYxR2pKVFV5OUU0OGwxbmhyWmJoZlJSQWpxdFVuT2VSSG0xazJfcTRoSm9mNXNMZE1IUTVRQnpUNlFzZmFGMG13MG55OFJKRGdkWGl0SzBJWWRqXzNBeG52ZVBmN1JXR3RjaDFJV1VlTTNaWUtYMXZBN1d5M0xJU05xdkNhR2E3RU1nVkJGX21keTduQdIB2gFBVV95cUxQQnE3Z3d2M0kxdGR0VGVzUHBoRW5ScVlTcHltTlJJZUNrVFd1LWtZa01RdU16SUxZbC1LbkFYZnFrdVhzaTBnNmVLU280UzBXSmZ5d21mNTZtNlpVYjNlSHdiNjZibGZXNWpyX3VsUFhFMUR1c3JBUVVGOVRyRGdEWjdRajlXQjMyUkl0ZHRhMkJfdTJqRHlqMGdjZDVjTFBRM0lFZDZ4c0lPelEtdlBzZEQ2VlZoVVlMMnNDWnVxbXpNLUFkWkFZTXg0S3Z0aFlaRjJsT2RKbEctQQ?oc=5",
-   "date": "2026-09-26"
-  },
-  {
-   "provider": "rapido",
-   "city": "hyderabad",
-   "area": null,
-   "signal": "news_live",
    "title": "Rapido Ownly expands to Hyderabad, its second city - The Financial Express",
    "source": "The Financial Express",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONlhYZEJIUWNTS2hUSk9rUFhfWk03OGoxTE1LRVJ1WHJvZS1TN25hNUNXai0yRXh5M1ZabWxic1Y0SnZsYm1QQ1ZlTnEwQy1zbUVXLTEzLXVja3ktc0tKOG5jQTJZQjdRWTRNSjdnUDI3eGV3VVpLSG9nWE9qbUFrTmV1d3BhY0FYTGoxNWJ1SVJDQnZDZmhGMVlVdDllRGhQTkRJSVY5Yk_SAa8BQVVfeXFMTVExdlMydTkxT0JMVURnZEpCbVhfVkJIaEQ1RGpmUFd1SWtSdWdOSXplZXJ0c2RhYnN5U3VPcEotQVliNm5VbUx2eGJXOUpiVmJhZmsxUEhldnRKYkVmbjZlZXFkODZ2NHgwb1VpaWRnbGpSOUJjQkk2amxFZFZUellLOVRjSUhtOFYybHZfeXpLTjlGY3JHUWNudHU1NmFvYjJHdmpQb3JUdGpkVFFSaw?oc=5",
    "date": "2026-09-26"
+  },
+  {
+   "provider": "rapido",
+   "city": "bengaluru",
+   "area": null,
+   "signal": "news_soon",
+   "title": "Rapido has officially launched its food delivery app Ownly across Bengaluru, entering India’s fiercely competitive food delivery market. The ride booking app rolled out Ownly citywide on March 3 after running pilot tests for several months in areas like Koraman - LinkedIn",
+   "source": "LinkedIn",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFo4Y18tVmZoUHhGbVAwNUpsaVNJdnlWQnQwZGZvdldUb1d1YTZVVkdrcHNmT1k5cGs0XzFuckNJMXZHS0NrU0l3RnRfLUdTMzlJSzlHLTJ1YmpuUWJUekRQS0VMS0hSYXNLTmxSYldEQTdnMHJnTzNyR05wcTNUal9MLW1Zc3FDd2R4TUNBTk80Wk1XZkNmMk82OXU1MmtzdlJTQWt0RFlJdktHUmRQX2dHSXF5RnpnWU5n?oc=5",
+   "date": "2026-03-04"
   },
   {
    "provider": "rapido",
@@ -463,16 +493,6 @@
   },
   {
    "provider": "rapido",
-   "city": "hyderabad",
-   "area": null,
-   "signal": "news_live",
-   "title": "Rapido launches Ownly in Hyderabad with Jadal Biryani campaign - The Hans India",
-   "source": "The Hans India",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR3Q3a0x0ZHd6eEp4R2NRUUcyQkxKM1lHNDR5QUc1NjBVR05SbDRvWi1RV1FXYjl2M0xFWlE5NnRiejBIRHd0QzVPNkY1amFRZkJudUNSSEFmejdpX0ZGZjAweFJNYU1tQi10cmhpQXpmY2JRSW80b2pjSDVkU211VU1QOGpOd1VzTGNMV3hWRENvLW51aEZiT2dmZ09CYjhaUm5TRTN6RGxpR1RUMHZzbmlyeXp1NHozb1ZYQzln0gHDAUFVX3lxTE9yX3pRbXQ0WV9IaWpkVFRaT2lxWEt1akIxa2tqbE9qUVBWSUEzYnctWl9iTFAyRE1IdzlLN1dkVjlVS3c0Ri1BTWFaN21ERjRCaXZINE1uamd2WVhRX01fYWJyU281a2VnSkE4NnhoRm9jOFRIRnhLNDZnQ0lPSnRGTzFwUWtJU2xDdzk5Q1JMT0ZsZmh1SndWYThqMEpiQnBLam1qaHBIODdtb1JaR3d2eF9vU0NjOUZCZnRVajJPdGgzUQ?oc=5",
-   "date": "2026-09-27"
-  },
-  {
-   "provider": "rapido",
    "city": "bengaluru",
    "area": null,
    "signal": "news_soon",
@@ -480,36 +500,6 @@
    "source": "BusinessLine",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd1Zic2pSazZzb1NDUkhVRklvSmVTdnJTc3JVaHBtT3VIUGEzVkhpUXJqekswNWhiQ3ZlV3NaUmlWeWdiWkp5a2RxeklydkpxemFtMFdwQlZFVkoweDl1elgtOHhCOTNlZG5BSmdVTkJBSG4wM2k0ZjN4Y2dEZzRVRDFzcno5b3RCZGdDWGFFbk5XaHRpR1lSN1g2SXJUei1DOUMzaFV0eHRRWTZ0QzBDMUc2TXZfOEdUbnM0UHlpbjB5RHNyYkNvNUxqZm5STEtUQUVPMXNJb3FJUdIB4AFBVV95cUxOQjg2SGxLUnp4blNQNng3WnZzdXdvWEItc0dJcUxVQnRoNnU3eURHNDdCN3UzUWtpVFlFckhZSnNDWGk2cDZueDR5VGozNHVFay05aFdIRUhIdmlUTFg0ellDWGFhc3ZuSUd2OTlPTjlLdmZ1Y2dPN2VfVDY1d2N4RnBLaUU4N0tNc0o5YXRrV09oQldBY3FRbENmWUVHNDZZUjJjN0dJZnd6X0hTcEJodDZGVHJkeFJJWHZMNHJTN29KeUlSNzdYQmc2TjB0bXl6MERHbksybDZjRlhySWt1VA?oc=5",
    "date": "2026-08-21"
-  },
-  {
-   "provider": "rapido",
-   "city": "hyderabad",
-   "area": null,
-   "signal": "news_live",
-   "title": "Rapido’s ‘Ownly’ enters Hyderabad with zero-commission food delivery model - Telangana Today",
-   "source": "Telangana Today",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTE9LWTFhSHhnNmpPQ3hHWVNRb2FvbVZ2M3VhU2syWnVCaDI1aEdMa2RQbTJRb2tDcEJxMWdCR051V2k2Z29CWURGaDQxWF9aS21ZclJkYTRXT19fOEVaVndKVFg2TGx2WGZUc1REenpHSGZDM0ZoYmxjZkxNTTllZnZwZEcybU5lcHU2MmoyNlRidDZRM3FvSDFsbzhOV1U?oc=5",
-   "date": "2026-09-26"
-  },
-  {
-   "provider": "rapido",
-   "city": "hyderabad",
-   "area": null,
-   "signal": "news_live",
-   "title": "Rapido Launches Ownly in Hyderabad, Celebrates the City’s Captains with a Biryani Party - Passionate In Marketing",
-   "source": "Passionate In Marketing",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2IyckdXUHFsaTVDZEZJYWtjT0F0OURPY1ViVEUwaWJBM0NHTEgwamRvdzhibThFVGVVdGJheG00cXlqMVB1NDZVaFYyV01nck0tdl9PMURWT0t4WVd0MW5FcXlvaGpIZ3JQcGlaQ2dsZnl4ZW1JOEg5NUpZOWJkOUJuQS1Rc1F1dWZLNlhnWDFoZG1LTERIU3B2a1dmNW9WcXE4Slg4TVpPVFMzd2FvajZUbk8ydkdwbzllTGxKWF9kdw?oc=5",
-   "date": "2026-09-25"
-  },
-  {
-   "provider": "rapido",
-   "city": "bengaluru",
-   "area": null,
-   "signal": "news_soon",
-   "title": "Rapido has officially launched its food delivery app Ownly across Bengaluru, entering India’s fiercely competitive food delivery market. The ride booking app rolled out Ownly citywide on March 3 after running pilot tests for several months in areas like Koraman - LinkedIn",
-   "source": "LinkedIn",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFo4Y18tVmZoUHhGbVAwNUpsaVNJdnlWQnQwZGZvdldUb1d1YTZVVkdrcHNmT1k5cGs0XzFuckNJMXZHS0NrU0l3RnRfLUdTMzlJSzlHLTJ1YmpuUWJUekRQS0VMS0hSYXNLTmxSYldEQTdnMHJnTzNyR05wcTNUal9MLW1Zc3FDd2R4TUNBTk80Wk1XZkNmMk82OXU1MmtzdlJTQWt0RFlJdktHUmRQX2dHSXF5RnpnWU5n?oc=5",
-   "date": "2026-03-04"
   },
   {
    "provider": "rapido",
@@ -523,6 +513,16 @@
   },
   {
    "provider": "rapido",
+   "city": "hyderabad",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido launches Ownly in Hyderabad with Jadal Biryani campaign - The Hans India",
+   "source": "The Hans India",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR3Q3a0x0ZHd6eEp4R2NRUUcyQkxKM1lHNDR5QUc1NjBVR05SbDRvWi1RV1FXYjl2M0xFWlE5NnRiejBIRHd0QzVPNkY1amFRZkJudUNSSEFmejdpX0ZGZjAweFJNYU1tQi10cmhpQXpmY2JRSW80b2pjSDVkU211VU1QOGpOd1VzTGNMV3hWRENvLW51aEZiT2dmZ09CYjhaUm5TRTN6RGxpR1RUMHZzbmlyeXp1NHozb1ZYQzln0gHDAUFVX3lxTE9yX3pRbXQ0WV9IaWpkVFRaT2lxWEt1akIxa2tqbE9qUVBWSUEzYnctWl9iTFAyRE1IdzlLN1dkVjlVS3c0Ri1BTWFaN21ERjRCaXZINE1uamd2WVhRX01fYWJyU281a2VnSkE4NnhoRm9jOFRIRnhLNDZnQ0lPSnRGTzFwUWtJU2xDdzk5Q1JMT0ZsZmh1SndWYThqMEpiQnBLam1qaHBIODdtb1JaR3d2eF9vU0NjOUZCZnRVajJPdGgzUQ?oc=5",
+   "date": "2026-09-27"
+  },
+  {
+   "provider": "rapido",
    "city": "bengaluru",
    "area": null,
    "signal": "news_live",
@@ -533,6 +533,16 @@
   },
   {
    "provider": "rapido",
+   "city": "hyderabad",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido’s ‘Ownly’ enters Hyderabad with zero-commission food delivery model - Telangana Today",
+   "source": "Telangana Today",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTE9LWTFhSHhnNmpPQ3hHWVNRb2FvbVZ2M3VhU2syWnVCaDI1aEdMa2RQbTJRb2tDcEJxMWdCR051V2k2Z29CWURGaDQxWF9aS21ZclJkYTRXT19fOEVaVndKVFg2TGx2WGZUc1REenpHSGZDM0ZoYmxjZkxNTTllZnZwZEcybU5lcHU2MmoyNlRidDZRM3FvSDFsbzhOV1U?oc=5",
+   "date": "2026-09-26"
+  },
+  {
+   "provider": "rapido",
    "city": "bengaluru",
    "area": null,
    "signal": "news_live",
@@ -540,6 +550,16 @@
    "source": "Telangana Today",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGNPV2hWRnBRblBCRTV4MzlzNEdjR0VTcjV0dmNlNGwxMWdBRmpFUzZhVE9GT2U4SEFjd2VqSXhMQl81TzEtbVJUMGRGcXNVZEswRDRTenJsVTBWdnNnNTRTdGlxeUFBRzJkUEQ1YlljOUJubjM4TDRoVmNUY2N6bmd3U180ZGVjTWYydTUxbUM1YkJIekNTRXpTYmc5c0ZRUFZZaVFQdHlOZw?oc=5",
    "date": "2026-03-05"
+  },
+  {
+   "provider": "rapido",
+   "city": "mumbai",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido Launches ‘Rest Spaces’ for Gig Workers Across Mumbai. - Deccan Chronicle",
+   "source": "Deccan Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFlhaktGMDB0OFhzR05oZ3dFYmxad3hQbjdKQjNOOUdENmdNX2ZQUHlRc2QwYWh0b2RoY3Q1T0llMkkwaW5oMEZhS25iMHNkZnhfR2JFNFkwWUNqd0E4Q1AzWEtSdTlDaTVZOVR3YjBpQmtYb3FJczd4ZUVuSEdUcEowbDVGVmJqTnRlMGtEWS1KdFYzV1Z3aW1TMjdENkNhSWQyeUFlWUstd9IBrwFBVV95cUxOYWhaMS1jUVZ0eHZVbkVyV1JNVzA2SHFFc0dmZUprTnJlUTdOX2puZzM5NWxtLTRuY3BNNk80Ui1TbEdQbjROX0VXY1ZvR2QyWGxSQ2hYdUJWbFBIOVF5NDlKVmV0SmFDTVN2cGRXVW5RVXdjcGFfSnR5blc4bVpidmo4QnZvRkdwalI3ZGtOVHFhR1J1N2p5dXd2SS0xdlRkYlVFRFFHUW1BMTVYMElN?oc=5",
+   "date": "2026-05-27"
   },
   {
    "provider": "rapido",
@@ -560,16 +580,6 @@
    "source": "BusinessLine",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMDZGT1NyRER3M0F6TkstdzhDZzVzY1dlMnEzaktNbDNGQ0ZGb0tYLUZaVGRnVjZGM3lTWHVUWjlja196NjFOdmNfeXNVdW1hZDM4X0l5ZWVWVFJLd0U4cTFiNV9paUdyVUZ3Znd2UFAtb0xIV3pIb2RKc0ZqYjE1Z05zY2YtNUdGTDBka1FULXAtU1JTbzNIODMzVXVHUi02enVEdFFIaHN2ZlRCM2xvZWxvNU8wOElabXpB0gHCAUFVX3lxTE1fZEd3d0RvT3hiMlRaamhxT1pXVnN6cTQ5R3g1V3d5VjFMSzZTNEdYZnRSUndaaktQemdqcVNIQ3pNQ05WeFM3aXN4eVE0U3ZBajB2TUJHYnIzbjhZUkpqM1F6OTZQTE5OZFpvcVBkb1psUDQ5SEExdFR2MzYxM2VvbkdzclNjSlpGbnp3cmJ3MU1Sbk5sR0loT0cyTGpGQ0tsNFFET19vN29USGQ4Q1hiMUdZdmFBSXNJanVfdlY3MVF3?oc=5",
    "date": "2026-03-03"
-  },
-  {
-   "provider": "rapido",
-   "city": "mumbai",
-   "area": null,
-   "signal": "news_live",
-   "title": "Rapido Launches ‘Rest Spaces’ for Gig Workers Across Mumbai. - Deccan Chronicle",
-   "source": "Deccan Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFlhaktGMDB0OFhzR05oZ3dFYmxad3hQbjdKQjNOOUdENmdNX2ZQUHlRc2QwYWh0b2RoY3Q1T0llMkkwaW5oMEZhS25iMHNkZnhfR2JFNFkwWUNqd0E4Q1AzWEtSdTlDaTVZOVR3YjBpQmtYb3FJczd4ZUVuSEdUcEowbDVGVmJqTnRlMGtEWS1KdFYzV1Z3aW1TMjdENkNhSWQyeUFlWUstd9IBrwFBVV95cUxOYWhaMS1jUVZ0eHZVbkVyV1JNVzA2SHFFc0dmZUprTnJlUTdOX2puZzM5NWxtLTRuY3BNNk80Ui1TbEdQbjROX0VXY1ZvR2QyWGxSQ2hYdUJWbFBIOVF5NDlKVmV0SmFDTVN2cGRXVW5RVXdjcGFfSnR5blc4bVpidmo4QnZvRkdwalI3ZGtOVHFhR1J1N2p5dXd2SS0xdlRkYlVFRFFHUW1BMTVYMElN?oc=5",
-   "date": "2026-05-27"
   },
   {
    "provider": "rapido",
@@ -602,6 +612,16 @@
    "date": "2026-03-03"
   },
   {
+   "provider": "rapido",
+   "city": "bengaluru",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido rolls out zero-commission food delivery platform Ownly across Bengaluru, plans tier-1 expansion - BusinessLine",
+   "source": "BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZUVrNkRVdzBaTnVWNkliaFNUVmd1WnBySlZmNTlweEtTSHhld0hGTDIxZnpOWHJnelVpUUNla3dnS1FZZGVwM0p1NmdBdllhT3FCalFwb1k0NFNKZnhLWVlKTFNQWF91TlFabDZOMEJzUDh1WTBJQ1o2ejBhMlViUDNvNlMybXYtWU5GeDZIQktHUHlNVktHcHZZYWNXeHh2YUdfYWJTUXg1Wi12bXVhbjh6ZDNrSy1ZT2lNZTZhZmJDRHVBRlVSYnFkUmp5VWc4dmRVWUFXNWdJM0VtUTdzZ256d2lrX05IYmlYM0tMSnNOVkdwTnN3dmprcjLSAYMCQVVfeXFMTVBYc2FmcV93ckltNWVWd2RDSW9HR3ZhWjRabWJsQ1d0emdhejBpRlhqem1IbHFHWXdSeU9zUnBZQTcxTDBFTGNtSGYtakhudV9MODFWTTVudUxvUmVleVlxbGMwXzM2YUF3bkxFYXZhU2RjeXFOMFBFdE56ZnF5SC1MMm0xSFFNU25yVmRCQ0R2VFh4LVJIbmlnMHZ3Zm50Wk9jdjNKV3VtV2tVTnJ5aEFiM0lnMjR2SUhiUFpubzE2ZHFXNktLcEJwd00yUmlwS0ZKOHZaemU1ZkpUN2FjelN4UEc0TmlxT3dLUlNpSzR5TjdCcnVNeTZNOU82WW9iSE5CNA?oc=5",
+   "date": "2026-02-06"
+  },
+  {
    "provider": "nammayatri",
    "city": "bengaluru",
    "area": null,
@@ -610,6 +630,16 @@
    "source": "Indian Startup News",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFJzbjFkQWJJUlNxMkcyc0xsY19RVnJXZWlDWXR3OW1aNlp1cmwxNmxRckFGeTIxT09ETnFPd2FYYTFCbmdLcU5uMG1RVGFzZ1R1eExrQ0VxWFpFWnUxTTlpY2dBOHlZbm5mMFp6VnlWcmVJRnN3SnpZRllVT01Ha05qT0t1QjRDLWxUWlZHemVkTnRTWFlQVVdMdFRTVG8xdndoTDhlTWNhOUhhMG5tWDdoQmR2SFJ1QTVIRHRLaHZneU1zR1g0bEw3SnpCSXBJYzZSOWtR0gHWAUFVX3lxTFBUUnNuMWRBYklSU3EyRzJzTGxjX1FWcldlaUNZdHc5bVo2WnVybDE2bFFyQUZ5MjFPT0ROcU93YVhhMUJuZ0txTm4wbVFUYXNnVHV4TGtDRXFYWkVadTFNOWljZ0E4eVlubmYwWnpWeVZyZUlGc3dKellGWVVPTUdrTmpPS3VCNEMtbFRaVkd6ZWROdFNYWVBVV0x0VFNUbzF2d2hMOGVNY2E5SGEwbm1YN2hCZHZIUnVBNUhEdEtodmd5TXNHWDRsTDdKekJJcEljNlI5a1E?oc=5",
    "date": "2026-09-12"
+  },
+  {
+   "provider": "rapido",
+   "city": "hyderabad",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido Launches Ownly in Hyderabad, Celebrates the City’s Captains with a Biryani Party - Passionate In Marketing",
+   "source": "Passionate In Marketing",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2IyckdXUHFsaTVDZEZJYWtjT0F0OURPY1ViVEUwaWJBM0NHTEgwamRvdzhibThFVGVVdGJheG00cXlqMVB1NDZVaFYyV01nck0tdl9PMURWT0t4WVd0MW5FcXlvaGpIZ3JQcGlaQ2dsZnl4ZW1JOEg5NUpZOWJkOUJuQS1Rc1F1dWZLNlhnWDFoZG1LTERIU3B2a1dmNW9WcXE4Slg4TVpPVFMzd2FvajZUbk8ydkdwbzllTGxKWF9kdw?oc=5",
+   "date": "2026-09-25"
   },
   {
    "provider": "rapido",
@@ -639,16 +669,6 @@
    "title": "Rapido’s Ownly launches food delivery across Bengaluru, eyes multi-city expansion - The Financial Express",
    "source": "The Financial Express",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNzc3OFlUMkRUbVNoMVB0SVNJclZ0dXNXcWpralJXTWxkV25BWERSMWNTTjBwak9VSVFiaG5hQTVfV3pNZnZ1LTNPTVpPQ0poOG5rUF9WNm4zckhnT0QxSGFMaHlJMEtBZ0RVVkk5dEpzT0FPN3hubUh1d214QjdCTkFZQ1hTVE1iOHAybmQ2bGdQSTdJSzJXNUZyQl84ZWF3RE91WGhMS0dCNS1YQm1IdjQ5bktfclgzSDV4N1ZaM1ZqbTJKS3ZHc1VGVndwc3JE0gHXAUFVX3lxTE85dy1Rd0ZlNW5ZUjFTdWwyT0xKVnpodjJmamVQVmR4ekxpQmZuM05oOWcya19xdldxMlJ3LWtkQ0RIaDdOYnB0VGtyMzFzQjFvVlFyeGI2Qy1fSzNtbkxDby03S1ZkMkZQZThXRlVJcmV6WlppTC1lRGdZMnYtLWNmeFM3OHlnSWZsai02cGVqbXdvMS1XaVVEMGpjRm4zdVpka1VOYTdtT1VEempzSUtJZHY5MUdvOV9vQ0hJSkhsWEppVFFYcU9zZ0JrSF83Z2dpeHpvdVRJ?oc=5",
-   "date": "2026-02-06"
-  },
-  {
-   "provider": "rapido",
-   "city": "bengaluru",
-   "area": null,
-   "signal": "news_live",
-   "title": "Rapido rolls out zero-commission food delivery platform Ownly across Bengaluru, plans tier-1 expansion - BusinessLine",
-   "source": "BusinessLine",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZUVrNkRVdzBaTnVWNkliaFNUVmd1WnBySlZmNTlweEtTSHhld0hGTDIxZnpOWHJnelVpUUNla3dnS1FZZGVwM0p1NmdBdllhT3FCalFwb1k0NFNKZnhLWVlKTFNQWF91TlFabDZOMEJzUDh1WTBJQ1o2ejBhMlViUDNvNlMybXYtWU5GeDZIQktHUHlNVktHcHZZYWNXeHh2YUdfYWJTUXg1Wi12bXVhbjh6ZDNrSy1ZT2lNZTZhZmJDRHVBRlVSYnFkUmp5VWc4dmRVWUFXNWdJM0VtUTdzZ256d2lrX05IYmlYM0tMSnNOVkdwTnN3dmprcjLSAYMCQVVfeXFMTVBYc2FmcV93ckltNWVWd2RDSW9HR3ZhWjRabWJsQ1d0emdhejBpRlhqem1IbHFHWXdSeU9zUnBZQTcxTDBFTGNtSGYtakhudV9MODFWTTVudUxvUmVleVlxbGMwXzM2YUF3bkxFYXZhU2RjeXFOMFBFdE56ZnF5SC1MMm0xSFFNU25yVmRCQ0R2VFh4LVJIbmlnMHZ3Zm50Wk9jdjNKV3VtV2tVTnJ5aEFiM0lnMjR2SUhiUFpubzE2ZHFXNktLcEJwd00yUmlwS0ZKOHZaemU1ZkpUN2FjelN4UEc0TmlxT3dLUlNpSzR5TjdCcnVNeTZNOU82WW9iSE5CNA?oc=5",
    "date": "2026-02-06"
   },
   {
@@ -710,16 +730,6 @@
    "source": "Business Standard",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNjFkYnUyMS1ZT1FzZ2kyUGMzMXBLTWhxek55UkpKWmh3dUl3aFowQmF0NlQ4bUhMNkJiM0JTTmFhQ0VGeG5ubUM0V05xV3dmdmdaMlVFUENreks1QmtfbzdUaW9DU0M4NUpnY1BkVGV0M3NONkJ1bWdiRVd6YWpkZEYwOVlsTlBOMEE5dmJZUWYtUjRpeDNxRGxiQThLRXZxZm1GTFhmSHEzSENVQkpXa3lUa3U4ajFKNjN4QkI0UWpud2lLOFlidzBtY09YeFdWS0tNSNIB2gFBVV95cUxNdGNHU2pMU1gyQmphNzR3U2FBVE9wTkxjMGpsZlFnYUNEUjY5cmx6WVBKelZUQy0tZXMwaDA1N2ZXRGNBVUZJNGtuNnpPaTVqVm1rbEFWVlQ1OWRnT0wyUnJWOVo4MWJrNmlpVEdhMHhnRTc1MDR6cUlWNVhUcWJZQVd2cGRkS3Z4VEg1eEpyTElaV3R2MnBZOEhCU2FhU3pYWHRGWHZETk41Q3ZGVlhrWkRDdVlmcXAzd2l0c3ZKeGs5SzRWZFNBMjhZdjhaUFNxemU5NmEtTWJtZw?oc=5",
    "date": "2026-04-01"
-  },
-  {
-   "provider": "instamart",
-   "city": "mumbai",
-   "area": null,
-   "signal": "news_live",
-   "title": "Instamart launches viral 'Aamnivorous' kits in Mumbai - Adgully",
-   "source": "Adgully",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjZhYVloOHdOb1B2NkpLTUpHTlhtVGptNG5BNHVtLTlRWjhlYzNvUUQwMUg4TmhWclBDQ1Z4b1NZOVZUbUJwX2w5TFdaOS1MTkdNeW9LblQ5aFhZbXp6anNnYWpqcThPSUVrYWJLeWI0OU94ZnJ3ZTFiR3hSaThRLTlhdmJQdXVFb2tCZ25vZw?oc=5",
-   "date": "2026-07-08"
   },
   {
    "provider": "fkmin",
