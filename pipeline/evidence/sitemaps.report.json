@@ -1,11 +1,11 @@
 {
  "collector": "sitemaps",
- "ran_at": "2026-12-21T07:55:55Z",
+ "ran_at": "2026-12-22T08:11:38Z",
  "ok": true,
- "items": 3596,
- "prev_items": 3597,
+ "items": 4374,
+ "prev_items": 3596,
  "errors": [
-  "www.zomato.com: https://www.zomato.com/sitemap.xml (TimeoutError)",
+  "www.zomato.com: https://www.zomato.com/sitemap.xml (HTTPError)",
   "www.actcorp.in: https://www.actcorp.in/sitemap.xml (HTTPError)"
  ]
 }
