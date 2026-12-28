@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-21T08:27:34Z",
+ "collected_at": "2026-12-28T08:57:42Z",
  "items": [
   {
    "provider": "golds",
@@ -2902,6 +2902,13 @@
   {
    "provider": "apollo",
    "signal": "store",
+   "lat": 17.50229,
+   "lng": 78.36183,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
    "lat": 17.35557,
    "lng": 78.52156,
    "store": "apollo pharmacy"
@@ -2939,6 +2946,706 @@
    "signal": "store",
    "lat": 17.98664,
    "lng": 79.61452,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.23597,
+   "lng": 80.05368,
+   "store": "Apollo pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.28969,
+   "lng": 80.44127,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.99755,
+   "lng": 80.52222,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.2343,
+   "lng": 80.14689,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4763,
+   "lng": 80.70693,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.47601,
+   "lng": 80.70689,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4771,
+   "lng": 80.709,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4796,
+   "lng": 80.61683,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.53045,
+   "lng": 80.59677,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.51823,
+   "lng": 80.63008,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.53675,
+   "lng": 80.59917,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4979,
+   "lng": 80.6368,
+   "store": "apollo pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4979,
+   "lng": 80.6368,
+   "store": "apollo pharmacy vijayawada"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4979,
+   "lng": 80.6368,
+   "store": "apollo pharmacy vijayawada"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4979,
+   "lng": 80.63681,
+   "store": "apollo pharmacy vijayawada"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.49791,
+   "lng": 80.63681,
+   "store": "apollo pharmacy vijayawada"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.50268,
+   "lng": 80.63991,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.50136,
+   "lng": 80.64227,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.4898,
+   "lng": 80.67274,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.48732,
+   "lng": 80.67851,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 16.48904,
+   "lng": 80.68768,
+   "store": "Blinkit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.51004,
+   "lng": 80.6385,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.5063,
+   "lng": 80.64832,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.51749,
+   "lng": 80.64631,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.52312,
+   "lng": 80.68684,
+   "store": "Apollo pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.49008,
+   "lng": 80.68809,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.49615,
+   "lng": 80.69068,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.53957,
+   "lng": 80.80053,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.5416,
+   "lng": 81.50269,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.54202,
+   "lng": 81.51662,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.54499,
+   "lng": 81.52617,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.00669,
+   "lng": 81.78335,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.01782,
+   "lng": 81.78136,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.86569,
+   "lng": 81.92739,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.93488,
+   "lng": 82.2271,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.68714,
+   "lng": 83.01321,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.8283,
+   "lng": 82.93161,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.82539,
+   "lng": 82.93896,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.99043,
+   "lng": 82.98253,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.68807,
+   "lng": 83.13384,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 17.6839,
+   "lng": 83.19836,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.69931,
+   "lng": 83.15922,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.7161,
+   "lng": 83.19656,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.70918,
+   "lng": 83.20484,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.79057,
+   "lng": 83.12397,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74744,
+   "lng": 83.21377,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74873,
+   "lng": 83.21942,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74683,
+   "lng": 83.22213,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74581,
+   "lng": 83.22248,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.75301,
+   "lng": 83.21743,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74359,
+   "lng": 83.23332,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74052,
+   "lng": 83.24494,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.7402,
+   "lng": 83.25269,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74,
+   "lng": 83.2513,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.75015,
+   "lng": 83.24857,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74963,
+   "lng": 83.25609,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.77655,
+   "lng": 83.21612,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.77494,
+   "lng": 83.21629,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.77137,
+   "lng": 83.23695,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.79926,
+   "lng": 83.2108,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.82041,
+   "lng": 83.20574,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.70432,
+   "lng": 83.29754,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73503,
+   "lng": 83.27166,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73419,
+   "lng": 83.27315,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.7349,
+   "lng": 83.2705,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.71685,
+   "lng": 83.30794,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.72695,
+   "lng": 83.29968,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.72981,
+   "lng": 83.30642,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.7323,
+   "lng": 83.29925,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73503,
+   "lng": 83.30425,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73384,
+   "lng": 83.30728,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.71519,
+   "lng": 83.31164,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.71855,
+   "lng": 83.3112,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.72388,
+   "lng": 83.31841,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 17.72427,
+   "lng": 83.31763,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73721,
+   "lng": 83.32198,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73213,
+   "lng": 83.31689,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.72899,
+   "lng": 83.32815,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73613,
+   "lng": 83.3345,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73204,
+   "lng": 83.33321,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.73842,
+   "lng": 83.31308,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74362,
+   "lng": 83.31508,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74473,
+   "lng": 83.32801,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.74645,
+   "lng": 83.33203,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.7637,
+   "lng": 83.33067,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.80451,
+   "lng": 83.34302,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.80345,
+   "lng": 83.35277,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.82438,
+   "lng": 83.35676,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.89821,
+   "lng": 83.18686,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.90135,
+   "lng": 83.18991,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.93123,
+   "lng": 83.42584,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.92946,
+   "lng": 83.42921,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.97675,
+   "lng": 83.50682,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.30855,
+   "lng": 80.43697,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.33331,
+   "lng": 80.44331,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.01201,
+   "lng": 81.78022,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.02489,
+   "lng": 81.77542,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 16.93495,
+   "lng": 82.22707,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.37968,
+   "lng": 82.36883,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 17.80531,
+   "lng": 83.2092,
    "store": "Apollo Pharmacy"
   },
   {
@@ -3040,6 +3747,13 @@
    "store": "cult.fit"
   },
   {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 19.05813,
+   "lng": 72.83387,
+   "store": "Apollo Pharmacy"
+  },
+  {
    "provider": "golds",
    "signal": "store",
    "lat": 19.06127,
@@ -3058,6 +3772,20 @@
    "signal": "store",
    "lat": 19.13011,
    "lng": 72.81788,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "instamart",
+   "signal": "store",
+   "lat": 19.12699,
+   "lng": 72.83538,
+   "store": "Instamart Dark Store"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 19.15752,
+   "lng": 72.84605,
    "store": "Apollo Pharmacy"
   },
   {
@@ -3101,6 +3829,13 @@
    "lat": 18.45493,
    "lng": 73.82818,
    "store": "Gold's Gym"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 18.47527,
+   "lng": 73.86207,
+   "store": "Gold's gym"
   },
   {
    "provider": "golds",
@@ -3402,6 +4137,986 @@
    "lat": 20.30908,
    "lng": 85.87033,
    "store": "Apollo Pharmacy Satya Vihar"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.01681,
+   "lng": 72.47023,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.04567,
+   "lng": 72.55227,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.71577,
+   "lng": 75.9155,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.72387,
+   "lng": 75.82754,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.73652,
+   "lng": 75.88553,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 24.5538,
+   "lng": 73.6937,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 25.14024,
+   "lng": 75.84363,
+   "store": "apollo pharmacy mahaveer nagar 2 kota"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 25.42583,
+   "lng": 81.81589,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 25.45571,
+   "lng": 81.83605,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 25.26011,
+   "lng": 82.98407,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.87731,
+   "lng": 87.78858,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 25.62416,
+   "lng": 85.10997,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.24091,
+   "lng": 87.86231,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.26358,
+   "lng": 87.83474,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.16999,
+   "lng": 88.41577,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.47569,
+   "lng": 88.35889,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.4773,
+   "lng": 88.37643,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.51899,
+   "lng": 88.38552,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.56928,
+   "lng": 88.43327,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.60072,
+   "lng": 88.40635,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.62007,
+   "lng": 88.3951,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.62143,
+   "lng": 88.40164,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.63647,
+   "lng": 88.41078,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.64417,
+   "lng": 88.43953,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.56722,
+   "lng": 88.51238,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.74993,
+   "lng": 88.34602,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "zepto",
+   "signal": "store",
+   "lat": 22.69427,
+   "lng": 88.46693,
+   "store": "Zepto Madhyamgram store"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.79199,
+   "lng": 88.33386,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.96934,
+   "lng": 88.43119,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.97617,
+   "lng": 88.43413,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.97142,
+   "lng": 88.4634,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.98032,
+   "lng": 88.43785,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.76767,
+   "lng": 88.53303,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.76765,
+   "lng": 88.54148,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.94208,
+   "lng": 88.6391,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.24235,
+   "lng": 88.43441,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.60913,
+   "lng": 88.38374,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.60922,
+   "lng": 88.38303,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.61405,
+   "lng": 88.382,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.60984,
+   "lng": 88.38413,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.60975,
+   "lng": 88.38281,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 25.51604,
+   "lng": 90.21606,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.59597,
+   "lng": 88.41653,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.74239,
+   "lng": 88.35047,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 22.94208,
+   "lng": 88.63911,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.40671,
+   "lng": 88.36843,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 23.41088,
+   "lng": 88.36754,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.81299,
+   "lng": 75.76397,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.80398,
+   "lng": 75.829,
+   "store": "Apollo Pharmacy Sector 9 Pratap Nagar"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 26.90766,
+   "lng": 75.74352,
+   "store": "Gold's Gym"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.39534,
+   "lng": 77.03023,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.39473,
+   "lng": 77.03154,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.41723,
+   "lng": 77.04671,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.425,
+   "lng": 77.06815,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.42882,
+   "lng": 77.09962,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.44628,
+   "lng": 77.06131,
+   "store": "Cult.Fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.47379,
+   "lng": 77.04753,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 28.51191,
+   "lng": 77.03914,
+   "store": "Gold's Gym"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.45307,
+   "lng": 77.08243,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.45295,
+   "lng": 77.08232,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.45304,
+   "lng": 77.09464,
+   "store": "cult.fit Ambience Public School"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.44339,
+   "lng": 77.10083,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.43576,
+   "lng": 77.11186,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.46727,
+   "lng": 77.0819,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.46022,
+   "lng": 77.08408,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.46256,
+   "lng": 77.08696,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 28.47689,
+   "lng": 77.09427,
+   "store": "BlinkIt"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.47681,
+   "lng": 77.09428,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.58887,
+   "lng": 77.0622,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.58526,
+   "lng": 77.06809,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.5946,
+   "lng": 77.04206,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.59227,
+   "lng": 77.04178,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.59463,
+   "lng": 77.04782,
+   "store": "Apollo pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 28.58657,
+   "lng": 77.07159,
+   "store": "Gold's Gym"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.54868,
+   "lng": 77.16708,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.57244,
+   "lng": 77.16713,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.73647,
+   "lng": 77.12092,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.71429,
+   "lng": 77.12949,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.72353,
+   "lng": 77.12736,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 27.20111,
+   "lng": 77.99811,
+   "store": "Gold's Gym"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.52207,
+   "lng": 77.2151,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.53651,
+   "lng": 77.2122,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.53368,
+   "lng": 77.23111,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.5372,
+   "lng": 77.24859,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.57499,
+   "lng": 77.17569,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 28.57426,
+   "lng": 77.17603,
+   "store": "Blinkit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.57076,
+   "lng": 77.21994,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.54221,
+   "lng": 77.25323,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.55323,
+   "lng": 77.2407,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 28.5559,
+   "lng": 77.24168,
+   "store": "Gold's Gym"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.56282,
+   "lng": 77.24459,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.56914,
+   "lng": 77.23762,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.56537,
+   "lng": 77.23895,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.57523,
+   "lng": 77.24156,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63373,
+   "lng": 77.20851,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63379,
+   "lng": 77.21704,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.60789,
+   "lng": 77.2938,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.60086,
+   "lng": 77.31608,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.61865,
+   "lng": 77.28476,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63342,
+   "lng": 77.2814,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.63922,
+   "lng": 77.29257,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63089,
+   "lng": 77.30596,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63922,
+   "lng": 77.36202,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63834,
+   "lng": 77.36893,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.63713,
+   "lng": 77.37603,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 28.64453,
+   "lng": 77.20102,
+   "store": "Blinkit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.69432,
+   "lng": 77.20405,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 28.70528,
+   "lng": 77.18989,
+   "store": "cult.fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.66006,
+   "lng": 77.31722,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.61128,
+   "lng": 77.43669,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "bbnow",
+   "signal": "store",
+   "lat": 28.42491,
+   "lng": 77.06442,
+   "store": "Bigbasket"
+  },
+  {
+   "provider": "zepto",
+   "signal": "store",
+   "lat": 28.42541,
+   "lng": 77.065,
+   "store": "Zepto"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 28.4258,
+   "lng": 77.06553,
+   "store": "Blinkit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 28.5458,
+   "lng": 77.18785,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "cult",
+   "signal": "store",
+   "lat": 26.87592,
+   "lng": 80.95726,
+   "store": "Cult Fit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.87631,
+   "lng": 80.98451,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.88543,
+   "lng": 80.9982,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 26.75505,
+   "lng": 83.36695,
+   "store": "gold's gym"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 27.56995,
+   "lng": 80.67548,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.17019,
+   "lng": 91.74724,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.1663,
+   "lng": 91.7669,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 26.15636,
+   "lng": 91.78274,
+   "store": "blinkit"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 26.16949,
+   "lng": 91.82922,
+   "store": "Blinkit"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.69374,
+   "lng": 88.4361,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.70812,
+   "lng": 88.4344,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.71877,
+   "lng": 88.42615,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.51456,
+   "lng": 88.71887,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.52502,
+   "lng": 88.71992,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "fkmin",
+   "signal": "store",
+   "lat": 26.52407,
+   "lng": 88.71764,
+   "store": "Flipkart Minutes Dark Store"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.52845,
+   "lng": 88.71918,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.51992,
+   "lng": 88.7277,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.5333,
+   "lng": 88.71507,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 26.58573,
+   "lng": 89.01368,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 31.61821,
+   "lng": 74.86873,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 32.68512,
+   "lng": 74.86145,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 30.3692,
+   "lng": 76.79927,
+   "store": "Gold's Gym Express"
+  },
+  {
+   "provider": "apollo",
+   "signal": "store",
+   "lat": 30.66978,
+   "lng": 76.8844,
+   "store": "Apollo Pharmacy"
+  },
+  {
+   "provider": "golds",
+   "signal": "store",
+   "lat": 30.71095,
+   "lng": 76.71123,
+   "store": "Gold's Gym"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 32.20518,
+   "lng": 76.32549,
+   "store": "Blinkit"
+  },
+  {
+   "provider": "blinkit",
+   "signal": "store",
+   "lat": 34.13227,
+   "lng": 74.82987,
+   "store": "Blinkit Darkstore Sudribal"
   }
  ]
 }
