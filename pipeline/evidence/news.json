@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-30T08:33:12Z",
+ "collected_at": "2026-12-31T08:33:47Z",
  "items": [
   {
    "provider": "blinkit",
@@ -16,30 +16,20 @@
    "city": "bengaluru",
    "area": null,
    "signal": "news_live",
-   "title": "Blinkit launches ambulance service in Bengaluru across four localities - MediaNews4U",
-   "source": "MediaNews4U",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDRWZnJ1R1FCMnBFSC1wdVduaTh1dFpWUVJNdE1tTmNDdzJ4TkcxZ05xcHU3VXYtbFgxSUh2eTgtM1BCaXFKS1FHcWlhZGhkTjZhQm9nLVd0a0g4ZGNsbjNHVm5SSWFacW9lSlFPckljQ1czNGdGWVlGTnZRZWtPV0JlTU1Dc2F5eWhrQkVzZ0xpQ2ZfTlFuZEgxVDIxR3oz?oc=5",
-   "date": "2026-11-18"
-  },
-  {
-   "provider": "blinkit",
-   "city": "bengaluru",
-   "area": null,
-   "signal": "news_live",
-   "title": "Blinkit Launches Rapid-Response Ambulance Service in Bengaluru; Opens Second Training Academy to Bolster Emergency Healthcare - This Week India",
-   "source": "This Week India",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVENsNExMT01GU1VLN0RjN0lfeS1udm5oYUZDdEY2UmdVRUloblpCVnQxQ29ZM2pKWlB4TTJ4WUN0OWo1U3NSMkNCc2l4NWRLUzJEbUJnUGNKdzBNRW1XZnA5NkxnbWZrYUpGVlBTM2I0TW1GVlJlN0M0WmFNSjN2VTFNTjJyLVNnYnNhZEZvbnVLbHl2dzRhcG00V1Uyemg2dWxyaE1ONTZMN2F4ZjRrYlpKV0d2bmw5dTdSUEIweWZUZW5Eam9zaTJleFRScFBKVlZTNWU1TlNhaEJEelkzdTVJNjZNT00?oc=5",
-   "date": "2026-11-18"
-  },
-  {
-   "provider": "blinkit",
-   "city": "bengaluru",
-   "area": null,
-   "signal": "news_live",
    "title": "Blinkit launches ambulances in four Bengaluru areas - The Times of India",
    "source": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0NjUHRPeUlPUVhyS21JTVJ5MjZvOC1hZzR4ckFMVm9hZVFvcmtsYkdxZ2ZJbUY3cXktLVZNS3p0c0pDOGxnRk9KTG5Lc2NWa1Zla2tsTHViQTV2UHVkNlZoMF9pWXhTcmhxVWtYdS1CZ09oM29zeEM2STkxbklZeVk4cXJKSVdreW1iMGNTMGViYnBuLUdwRks5Q1hUYzQ1N0NOV1A4YXZkWXlPX05HSUo5QTk2Qk9kd0RhOVVLWG1PUHdZQlRz0gHMAUFVX3lxTE42QWNsYmp3SXp2Z1RNTHZYS0JtUkJ4Tzh5ZC1FckJzMEdUZEdPNlhJSXpCOVJ2TlB1VzNYYU10VmhQT0p4X0I3QmVUWHVHclRwQTBSbmV5Q1l5cVJ4dkk0RlVXSG9IVGtVNjNheFJiTkFQT2xGRTd5WGRGRS1CeFBsTHBLVjR0Rm5zYVpjcmFUUnU5Y0wycXpIaGM4dDh4eWs4aGFDRURlODVQR3N6WUVjTzRtNWltNnhtdzhhNi1DdDZBZ1E0b0piczlsWA?oc=5",
    "date": "2026-11-13"
+  },
+  {
+   "provider": "blinkit",
+   "city": "bengaluru",
+   "area": null,
+   "signal": "news_live",
+   "title": "Blinkit launches ambulance service in Bengaluru across four localities - MediaNews4U",
+   "source": "MediaNews4U",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDRWZnJ1R1FCMnBFSC1wdVduaTh1dFpWUVJNdE1tTmNDdzJ4TkcxZ05xcHU3VXYtbFgxSUh2eTgtM1BCaXFKS1FHcWlhZGhkTjZhQm9nLVd0a0g4ZGNsbjNHVm5SSWFacW9lSlFPckljQ1czNGdGWVlGTnZRZWtPV0JlTU1Dc2F5eWhrQkVzZ0xpQ2ZfTlFuZEgxVDIxR3oz?oc=5",
+   "date": "2026-11-18"
   },
   {
    "provider": "blinkit",
@@ -60,6 +50,16 @@
    "source": "CIOL",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3JHZFpNaU9OLTlGVFJGc25nb095TnNPTTF0VDJaVldtVDBoZlNxNmJWaTUyLVh4bFo0bkh1ekZYTmlmMTRzeVE2WWJuOVFSM1FKQ3ExdUZUMzFWbVM1TG9QYmVzNXU2RDY2U1lEUWViTVFqTnhEN2dFNkdNaXR4ZjROcF8xZ9IBhgFBVV95cUxPS3JHZFpNaU9OLTlGVFJGc25nb095TnNPTTF0VDJaVldtVDBoZlNxNmJWaTUyLVh4bFo0bkh1ekZYTmlmMTRzeVE2WWJuOVFSM1FKQ3ExdUZUMzFWbVM1TG9QYmVzNXU2RDY2U1lEUWViTVFqTnhEN2dFNkdNaXR4ZjROcF8xZw?oc=5",
    "date": "2026-11-16"
+  },
+  {
+   "provider": "blinkit",
+   "city": "bengaluru",
+   "area": null,
+   "signal": "news_live",
+   "title": "Blinkit Launches Rapid-Response Ambulance Service in Bengaluru; Opens Second Training Academy to Bolster Emergency Healthcare - This Week India",
+   "source": "This Week India",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVENsNExMT01GU1VLN0RjN0lfeS1udm5oYUZDdEY2UmdVRUloblpCVnQxQ29ZM2pKWlB4TTJ4WUN0OWo1U3NSMkNCc2l4NWRLUzJEbUJnUGNKdzBNRW1XZnA5NkxnbWZrYUpGVlBTM2I0TW1GVlJlN0M0WmFNSjN2VTFNTjJyLVNnYnNhZEZvbnVLbHl2dzRhcG00V1Uyemg2dWxyaE1ONTZMN2F4ZjRrYlpKV0d2bmw5dTdSUEIweWZUZW5Eam9zaTJleFRScFBKVlZTNWU1TlNhaEJEelkzdTVJNjZNT00?oc=5",
+   "date": "2026-11-18"
   },
   {
    "provider": "blinkit",
@@ -172,6 +172,16 @@
    "date": "2026-07-23"
   },
   {
+   "provider": "fkmin",
+   "city": "ahmedabad",
+   "area": null,
+   "signal": "news_live",
+   "title": "Flipkart Launches Micro Fulfilment Centers in Ahmedabad under ‘Flipkart Minutes’ to Enable Quick Delivery - Flipkart Stories",
+   "source": "Flipkart Stories",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdVJuak5MaEVzbWM5U0pEcXBGMWFJcW5oWm50RjQyXzFqS0FUR3htV0htQ2FRdzBidmJfb1JPUFV5OHlHaFRrQlQxQjMtX3NzVnd5SVYxNDh0T0JJdFdwSzVPWkhtbG50ZzFmRllwSHFnWGxmcXYtUnYzY29Kdy1jNmJ4RmY1TGFPcmRDM3RKdWc5NjNxRm8zVURhNDJXVWFWNkVTYjZLd2Z5RDhYektZMk5rQXRRRy1LRUZqVHk2RVl1Zy1NTl9HU0N3QTNPb2ZRMWhVQUFxaVJEbkRVVkE?oc=5",
+   "date": "2026-10-23"
+  },
+  {
    "provider": "bbnow",
    "city": "kolkata",
    "area": null,
@@ -223,16 +233,6 @@
   },
   {
    "provider": "amznow",
-   "city": "amritsar",
-   "area": null,
-   "signal": "news_live",
-   "title": "Amazon launches fast delivery service Amazon Now in Amritsar, Jaipur - ET Retail",
-   "source": "ET Retail",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMmhhQS1TM0RHQ2xSNmswV1UzWnlHc1FvN1ZyaG1QOWxfSHBFTlF4VlV5dW5PQlA5eUVlRVc1TVUzelRDQVp5VlJTLW5hQzB5M2NRVENCVkNfNGZPWnZsSFp2aENKdW8wMmFRYkoyYUhLbGZRY2YwY2cySUV6OXVIR1NNUzg0b1ZFQVpJMDVJSnNYUVgxVVpYQWhucmRYYzktVXNnQmdHejhVZzlwLVBiVkRoaHZQSTRySHluNWwtZ3JINnJqMk42QXhlbzhBdHNrUFB1bUdHZERXY3daMGs3UtIB5gFBVV95cUxObHdTVnQzN3lwS090ZGU4LTQzazd4V3pEWlZ2dU5uMndQcFZpRzV2LTVFeF9CQWxfazJla1VQLURtcy1xclRERWZRdWp4cG9TLUFiMDA4N2NNWVNLQ0puOENHSDNXMEtFYmc5eHNReEZaZ0lqYXBSdmJCSnloWER1ZVpvc29UODFwQmJ3T0kyeHVna3l3MVlIV2gxNFhtZ2dRLWpDMUtlNTNtcVZPb3IzWFM4VnN6YTlUNFp0ZHVVZ0s3eGZjWGJPeFQwVHpURGVZbzV2dXl0S3hhQnBBLURrSXFSOER6Zw?oc=5",
-   "date": "2026-09-25"
-  },
-  {
-   "provider": "amznow",
    "city": "jaipur",
    "area": null,
    "signal": "news_live",
@@ -243,7 +243,17 @@
   },
   {
    "provider": "amznow",
-   "city": "kochi",
+   "city": "amritsar",
+   "area": null,
+   "signal": "news_live",
+   "title": "Amazon launches fast delivery service Amazon Now in Amritsar, Jaipur - ET Retail",
+   "source": "ET Retail",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMmhhQS1TM0RHQ2xSNmswV1UzWnlHc1FvN1ZyaG1QOWxfSHBFTlF4VlV5dW5PQlA5eUVlRVc1TVUzelRDQVp5VlJTLW5hQzB5M2NRVENCVkNfNGZPWnZsSFp2aENKdW8wMmFRYkoyYUhLbGZRY2YwY2cySUV6OXVIR1NNUzg0b1ZFQVpJMDVJSnNYUVgxVVpYQWhucmRYYzktVXNnQmdHejhVZzlwLVBiVkRoaHZQSTRySHluNWwtZ3JINnJqMk42QXhlbzhBdHNrUFB1bUdHZERXY3daMGs3UtIB5gFBVV95cUxObHdTVnQzN3lwS090ZGU4LTQzazd4V3pEWlZ2dU5uMndQcFZpRzV2LTVFeF9CQWxfazJla1VQLURtcy1xclRERWZRdWp4cG9TLUFiMDA4N2NNWVNLQ0puOENHSDNXMEtFYmc5eHNReEZaZ0lqYXBSdmJCSnloWER1ZVpvc29UODFwQmJ3T0kyeHVna3l3MVlIV2gxNFhtZ2dRLWpDMUtlNTNtcVZPb3IzWFM4VnN6YTlUNFp0ZHVVZ0s3eGZjWGJPeFQwVHpURGVZbzV2dXl0S3hhQnBBLURrSXFSOER6Zw?oc=5",
+   "date": "2026-09-25"
+  },
+  {
+   "provider": "amznow",
+   "city": "bhubaneshwar",
    "area": null,
    "signal": "news_live",
    "title": "Amazon Now expands to over 120 cities including Amritsar, Kochi and Bhubaneswar - About Amazon India",
@@ -263,7 +273,7 @@
   },
   {
    "provider": "amznow",
-   "city": "bhubaneshwar",
+   "city": "kochi",
    "area": null,
    "signal": "news_live",
    "title": "Amazon Now expands to over 120 cities including Amritsar, Kochi and Bhubaneswar - About Amazon India",
@@ -313,7 +323,7 @@
   },
   {
    "provider": "zomato",
-   "city": "kolkata",
+   "city": "mumbai",
    "area": null,
    "signal": "news_live",
    "title": "Zomato Rolls Out Limitless Delivery in Delhi NCR, Mumbai, Kolkata, More Indian Cities - Gadgets 360",
@@ -323,7 +333,7 @@
   },
   {
    "provider": "zomato",
-   "city": "mumbai",
+   "city": "kolkata",
    "area": null,
    "signal": "news_live",
    "title": "Zomato Rolls Out Limitless Delivery in Delhi NCR, Mumbai, Kolkata, More Indian Cities - Gadgets 360",
@@ -385,16 +395,6 @@
    "provider": "rapido",
    "city": "hyderabad",
    "area": null,
-   "signal": "news_live",
-   "title": "Rapido Launches Ownly in Hyderabad, Celebrates the City’s Captains with a Biryani Party - Odisha Diary",
-   "source": "Odisha Diary",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdE5vaENqdU1lTjMwalk1ZGNmdnFqU0xBLVA0NjlUeVFwbVhEcGFVclZrN19id2pVS1lqeDI1UnRac2pZZ1dLRmFtVU1NWkc0bVN4QktTZEdtQmVOaXVQbDNHLWdLaWdZR2FrVUJPTjd1a1MtWC00U3J2c2VtYWh3d3hReXp6UW5PQzA1a2h3cExfa2lPdXVuTHVKcTFOQnN0ZnNRc05YcEh3c094aGlR?oc=5",
-   "date": "2026-10-26"
-  },
-  {
-   "provider": "rapido",
-   "city": "hyderabad",
-   "area": null,
    "signal": "news_soon",
    "title": "Rapido launches Ownly in Hyderabad, plans to scale food delivery service to all metros in Oct-Dec - ET Retail",
    "source": "ET Retail",
@@ -410,6 +410,16 @@
    "source": "Business Standard",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdVZ6TVctSTFuMS1fd29abWNiUWQ0aFZtTGlJZ0FTVW1OLS1GNno4WjhiUWJhdWlNNkZsUTAwQTZHaU1PSFc2REU1QUZOX1hrZHBJZm45WVYzQW9jaVRwOFd1cFlIM19wdDU0RnJPeHhjVjN2bnhPazRBallCcm9tdENyWnRiN2pCamI3eGN5cHBwR0d3X2Fid0dqYS1WMzRQTHV6UVpsQ3Fjcm5nZHppR2RydDM4S29kM2dvRklUeXp4eUZUZ3ZOR3dvbmF0RThobjhXb1dIVdIB3AFBVV95cUxPQkNvM0NGd21GSVJjOEtnZ19rY1hxRUpGaWd5b01ublFYaUhWd3RfR0szRmsxUTEySWNwdHlpN2pvclFnd2FSTy1LQkJBcVNVbHVYbS1JRzNRNzVETXA1Z1cwc0RORGdTcjU2SUpjUmxJV0N5dklWOXFLZUN6LWJmMHdIRjV0WThweUlRV1oxaDRyT1VkX0ZMZ0tNamJqQXB4SVBwek16ZVBtZi1uYVpYNVdjSVB5LXMybjUxcGdRb3NpNTlYbC1hQURiSk1iNEc0bzcyZENuWXhiYnFu?oc=5",
    "date": "2026-09-25"
+  },
+  {
+   "provider": "rapido",
+   "city": "hyderabad",
+   "area": null,
+   "signal": "news_live",
+   "title": "Rapido Launches Ownly in Hyderabad, Celebrates the City’s Captains with a Biryani Party - Odisha Diary",
+   "source": "Odisha Diary",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdE5vaENqdU1lTjMwalk1ZGNmdnFqU0xBLVA0NjlUeVFwbVhEcGFVclZrN19id2pVS1lqeDI1UnRac2pZZ1dLRmFtVU1NWkc0bVN4QktTZEdtQmVOaXVQbDNHLWdLaWdZR2FrVUJPTjd1a1MtWC00U3J2c2VtYWh3d3hReXp6UW5PQzA1a2h3cExfa2lPdXVuTHVKcTFOQnN0ZnNRc05YcEh3c094aGlR?oc=5",
+   "date": "2026-10-26"
   },
   {
    "provider": "rapido",
@@ -516,20 +526,20 @@
    "city": "bengaluru",
    "area": null,
    "signal": "news_live",
-   "title": "Rapido launches Ownly food app in Bengaluru with latest campaign - afaqs!",
-   "source": "afaqs!",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGc5U1pwZWlfTEk4NzR1YXJPOThaZVllcU95d1oteWkwVWZndWNNUXBWS3VNOUx6YmlmSFY2Tkp4b1d1Wms1MWNsM1BWR2c1S1RGb3dEdXlJVXFPR1pfUVNOZEU1ZmVweUNhVk8yQ3NEcE1zVXQ1MjJ6eExETHFJZXBvUzRycHdFU3o1NGZBS2s4eWxYSDFzc21NUHJ5RDRlRGRsTUxxa3p3Tzd5ZFExZjJR?oc=5",
-   "date": "2026-03-03"
+   "title": "Rapido launches Ownly food delivery app in Bengaluru with no commission - Storyboard18",
+   "source": "Storyboard18",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnl0am1OZnBIQmp3ZUlVVnVsN09GZEcxejQzcGR1OW56TGdYT1M0bjBETDdZaHhRT1NGbHpobFN2anlFUmVlZmw1TW1HRkVzRm9SVlNQaEg1SlBwMjRrcDBpMVFYcjNOWVQ3elJ5NDRWc0I1ajc0OXY5Q3lnMFVCT25QNlJoRFJzVG9IRGZFLUJ3YXFXRXJnd3pJbGxjTVNldUx4MnNLUUsyWUNnLVZzTkpRc2t1VjhaSWxQYkpVZGNUQWlnc09vMm5BLWxJNzRPaEdj0gHYAUFVX3lxTE12U3BmazRld0hOS0gxMDZIVTlkYTVCZzRlVzZvc05TZ3MtcVVwMThsQnk4d0J3UkdUTlEyNVhVenJURmZFa2RuRzV4VWNVQXJ1am5qUmd0NlJGNWY1VjhrWk9nblUxVTBHMTBOeVc5b1lnMVdTRDJIbG9KS056bnN1MlZyNDFiUy1fRjZnUHdzQVh6QzJ0aGh1X0hxLXRqOE1ydTczWDdyN2FEQTJoY3VPbDJJd1prUlA5czZmMWRaaURSVTlRLUJWQnRiVzZCRERVT3NkX016Zw?oc=5",
+   "date": "2026-03-04"
   },
   {
    "provider": "rapido",
    "city": "bengaluru",
    "area": null,
    "signal": "news_live",
-   "title": "Rapido launches Ownly food delivery app in Bengaluru with no commission - Storyboard18",
-   "source": "Storyboard18",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnl0am1OZnBIQmp3ZUlVVnVsN09GZEcxejQzcGR1OW56TGdYT1M0bjBETDdZaHhRT1NGbHpobFN2anlFUmVlZmw1TW1HRkVzRm9SVlNQaEg1SlBwMjRrcDBpMVFYcjNOWVQ3elJ5NDRWc0I1ajc0OXY5Q3lnMFVCT25QNlJoRFJzVG9IRGZFLUJ3YXFXRXJnd3pJbGxjTVNldUx4MnNLUUsyWUNnLVZzTkpRc2t1VjhaSWxQYkpVZGNUQWlnc09vMm5BLWxJNzRPaEdj0gHYAUFVX3lxTE12U3BmazRld0hOS0gxMDZIVTlkYTVCZzRlVzZvc05TZ3MtcVVwMThsQnk4d0J3UkdUTlEyNVhVenJURmZFa2RuRzV4VWNVQXJ1am5qUmd0NlJGNWY1VjhrWk9nblUxVTBHMTBOeVc5b1lnMVdTRDJIbG9KS056bnN1MlZyNDFiUy1fRjZnUHdzQVh6QzJ0aGh1X0hxLXRqOE1ydTczWDdyN2FEQTJoY3VPbDJJd1prUlA5czZmMWRaaURSVTlRLUJWQnRiVzZCRERVT3NkX016Zw?oc=5",
-   "date": "2026-03-04"
+   "title": "Rapido launches Ownly food app in Bengaluru with latest campaign - afaqs!",
+   "source": "afaqs!",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGc5U1pwZWlfTEk4NzR1YXJPOThaZVllcU95d1oteWkwVWZndWNNUXBWS3VNOUx6YmlmSFY2Tkp4b1d1Wms1MWNsM1BWR2c1S1RGb3dEdXlJVXFPR1pfUVNOZEU1ZmVweUNhVk8yQ3NEcE1zVXQ1MjJ6eExETHFJZXBvUzRycHdFU3o1NGZBS2s4eWxYSDFzc21NUHJ5RDRlRGRsTUxxa3p3Tzd5ZFExZjJR?oc=5",
+   "date": "2026-03-03"
   },
   {
    "provider": "rapido",
@@ -622,16 +632,6 @@
    "date": "2026-02-06"
   },
   {
-   "provider": "rapido",
-   "city": "vijayawada",
-   "area": null,
-   "signal": "news_live",
-   "title": "A.P. Tourism launches ‘Driver-Cum-Guide’ training with Rapido in Vijayawada - The Hindu",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSi1hU0RheGE0Sno2WllsaGI1LXlGYmVOU1ZMLUx3TnRodmcta1FFTTh1aWx4X3dnZjA2ZThTaTdOcXBSbmRzRm5YbGhVNWRsMDlTMkZDMXY2Q0tfSHRENWt1VlFrbjZPWUgzcEpvNTcwN2lGekg0M1dxLVJxcVhLSjU4bjdlTmVjYXY5N1RkMXVXUFdlNGk4Mm9aaGJVQTJvY3p1SnFvckliUEhvY2VLM1J3Tzd3ZTBRQUFhWEpEdlZUdVlKanNPVFpUMThsd3NrSTRMUkFmSmUwcmxuTVHSAeQBQVVfeXFMTnZtWl8zT3dWZ3Q1RTRkQnUtNDlvNE1WazZTVzJHVzV5SF9QOEQ3aUtzMmtEYzJtY0pxZjI1NVgtWFlaSGFlNW5LeXgwN19MT19fSlRYaFFHcTl1U0dMS1NoUHQ3WlBNRFhFNUVVa1JtQ2hENnl4RWtpd2FkOHV5bWNFU2hka0xVbVctTFlQdS1QakktU1gxS3VIREVxUFFhRE1MS0U3bVpSbkJ3ZE53TnNSVVRvNFkyT3lxVDJPUVdKdjZLdktNbmhobGRvUzFPVFg3WXVBcGRRdU1nREdMTDRzRl96?oc=5",
-   "date": "2026-03-03"
-  },
-  {
    "provider": "nammayatri",
    "city": "bengaluru",
    "area": null,
@@ -640,6 +640,16 @@
    "source": "Indian Startup News",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFJzbjFkQWJJUlNxMkcyc0xsY19RVnJXZWlDWXR3OW1aNlp1cmwxNmxRckFGeTIxT09ETnFPd2FYYTFCbmdLcU5uMG1RVGFzZ1R1eExrQ0VxWFpFWnUxTTlpY2dBOHlZbm5mMFp6VnlWcmVJRnN3SnpZRllVT01Ha05qT0t1QjRDLWxUWlZHemVkTnRTWFlQVVdMdFRTVG8xdndoTDhlTWNhOUhhMG5tWDdoQmR2SFJ1QTVIRHRLaHZneU1zR1g0bEw3SnpCSXBJYzZSOWtR0gHWAUFVX3lxTFBUUnNuMWRBYklSU3EyRzJzTGxjX1FWcldlaUNZdHc5bVo2WnVybDE2bFFyQUZ5MjFPT0ROcU93YVhhMUJuZ0txTm4wbVFUYXNnVHV4TGtDRXFYWkVadTFNOWljZ0E4eVlubmYwWnpWeVZyZUlGc3dKellGWVVPTUdrTmpPS3VCNEMtbFRaVkd6ZWROdFNYWVBVV0x0VFNUbzF2d2hMOGVNY2E5SGEwbm1YN2hCZHZIUnVBNUhEdEtodmd5TXNHWDRsTDdKekJJcEljNlI5a1E?oc=5",
    "date": "2026-09-12"
+  },
+  {
+   "provider": "rapido",
+   "city": "vijayawada",
+   "area": null,
+   "signal": "news_live",
+   "title": "A.P. Tourism launches ‘Driver-Cum-Guide’ training with Rapido in Vijayawada - The Hindu",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSi1hU0RheGE0Sno2WllsaGI1LXlGYmVOU1ZMLUx3TnRodmcta1FFTTh1aWx4X3dnZjA2ZThTaTdOcXBSbmRzRm5YbGhVNWRsMDlTMkZDMXY2Q0tfSHRENWt1VlFrbjZPWUgzcEpvNTcwN2lGekg0M1dxLVJxcVhLSjU4bjdlTmVjYXY5N1RkMXVXUFdlNGk4Mm9aaGJVQTJvY3p1SnFvckliUEhvY2VLM1J3Tzd3ZTBRQUFhWEpEdlZUdVlKanNPVFpUMThsd3NrSTRMUkFmSmUwcmxuTVHSAeQBQVVfeXFMTnZtWl8zT3dWZ3Q1RTRkQnUtNDlvNE1WazZTVzJHVzV5SF9QOEQ3aUtzMmtEYzJtY0pxZjI1NVgtWFlaSGFlNW5LeXgwN19MT19fSlRYaFFHcTl1U0dMS1NoUHQ3WlBNRFhFNUVVa1JtQ2hENnl4RWtpd2FkOHV5bWNFU2hka0xVbVctTFlQdS1QakktU1gxS3VIREVxUFFhRE1MS0U3bVpSbkJ3ZE53TnNSVVRvNFkyT3lxVDJPUVdKdjZLdktNbmhobGRvUzFPVFg3WXVBcGRRdU1nREdMTDRzRl96?oc=5",
+   "date": "2026-03-03"
   },
   {
    "provider": "instamart",
